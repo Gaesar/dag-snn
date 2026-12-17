@@ -1,0 +1,509 @@
+2026-12-14 11:30:55 | Configuration: {"T": 4, "adapt": 0.5, "alpha": 1.0, "amp": true, "batch_size": 64, "data_root": "data", "device": "cuda", "dim": 128, "epochs": 40, "eval_batch_size": 128, "fake_data": false, "graph_seed": 0, "hidden": 128, "initial": 0.5, "lif_backend": "auto", "lr": 0.001, "margin": 0.1, "no_progress": false, "nodes": 30, "out_dir": "runs/main_s10_seed0", "p": 0.25, "prior": 0.3, "probe": 128, "resume": "", "rho": 0.5, "rho_edge": 0.5, "seed": 0, "sim_high": 1.0, "sim_low": 0.0, "smoke": false, "steps": 10, "tag": "main", "tasks": 0, "test_limit": 0, "train_limit": 0, "wd": 0.0001, "workers": 4}
+2026-12-14 11:30:57 | Torch 2.5.1+cu124 | cuda (NVIDIA GeForce RTX 4090 D), LIF torch, AMP True, output runs/main_s10_seed0
+2026-12-14 11:30:57 | Network 9174756 params, router 236289, 30 nodes, 104 gates, 10 classes/task
+2026-12-14 11:30:57 | Task 1/10 | train 5000 test 1000 | cosine [] | new channels/layer 64..64
+2026-12-14 11:31:09 | Task 1 epoch 1/40 CE 2.0750 margin 0.0000 train 24.22% 426.7 img/s | 11.72s lr 0.000999 peak 5.49 GiB scale 16384
+2026-12-14 11:31:19 | Task 1 epoch 2/40 CE 1.7823 margin 0.0000 train 38.24% 487.0 img/s | 10.27s lr 0.000994 peak 5.49 GiB scale 16384
+2026-12-14 11:31:30 | Task 1 epoch 3/40 CE 1.4487 margin 0.0000 train 50.50% 489.3 img/s | 10.22s lr 0.000986 peak 5.49 GiB scale 16384
+2026-12-14 11:31:40 | Task 1 epoch 4/40 CE 1.2690 margin 0.0000 train 57.68% 499.6 img/s | 10.01s lr 0.000976 peak 5.49 GiB scale 8192
+2026-12-14 11:31:50 | Task 1 epoch 5/40 CE 1.1570 margin 0.0000 train 61.40% 497.7 img/s | 10.05s lr 0.000963 peak 5.49 GiB scale 8192
+2026-12-14 11:32:00 | Task 1 epoch 6/40 CE 1.0765 margin 0.0000 train 63.70% 497.6 img/s | 10.05s lr 0.000946 peak 5.49 GiB scale 8192
+2026-12-14 11:32:10 | Task 1 epoch 7/40 CE 0.9918 margin 0.0000 train 66.94% 492.2 img/s | 10.16s lr 0.000927 peak 5.49 GiB scale 8192
+2026-12-14 11:32:20 | Task 1 epoch 8/40 CE 0.9476 margin 0.0000 train 68.34% 501.7 img/s | 9.97s lr 0.000906 peak 5.49 GiB scale 8192
+2026-12-14 11:32:30 | Task 1 epoch 9/40 CE 0.9067 margin 0.0000 train 69.54% 499.3 img/s | 10.01s lr 0.000882 peak 5.49 GiB scale 8192
+2026-12-14 11:32:40 | Task 1 epoch 10/40 CE 0.8375 margin 0.0000 train 71.96% 499.9 img/s | 10.00s lr 0.000855 peak 5.49 GiB scale 8192
+2026-12-14 11:32:50 | Task 1 epoch 11/40 CE 0.8046 margin 0.0000 train 72.68% 495.6 img/s | 10.09s lr 0.000827 peak 5.49 GiB scale 8192
+2026-12-14 11:33:00 | Task 1 epoch 12/40 CE 0.7776 margin 0.0000 train 74.14% 501.2 img/s | 9.98s lr 0.000796 peak 5.49 GiB scale 8192
+2026-12-14 11:33:10 | Task 1 epoch 13/40 CE 0.7286 margin 0.0000 train 75.14% 501.7 img/s | 9.97s lr 0.000764 peak 5.49 GiB scale 8192
+2026-12-14 11:33:20 | Task 1 epoch 14/40 CE 0.6789 margin 0.0000 train 76.90% 491.1 img/s | 10.18s lr 0.00073 peak 5.49 GiB scale 8192
+2026-12-14 11:33:31 | Task 1 epoch 15/40 CE 0.6686 margin 0.0000 train 77.36% 479.6 img/s | 10.43s lr 0.000695 peak 5.49 GiB scale 8192
+2026-12-14 11:33:41 | Task 1 epoch 16/40 CE 0.6206 margin 0.0000 train 79.26% 498.7 img/s | 10.03s lr 0.000658 peak 5.49 GiB scale 8192
+2026-12-14 11:33:50 | Task 1 epoch 17/40 CE 0.5937 margin 0.0000 train 79.96% 504.6 img/s | 9.91s lr 0.000621 peak 5.49 GiB scale 8192
+2026-12-14 11:34:01 | Task 1 epoch 18/40 CE 0.5539 margin 0.0000 train 80.92% 496.7 img/s | 10.07s lr 0.000583 peak 5.49 GiB scale 8192
+2026-12-14 11:34:11 | Task 1 epoch 19/40 CE 0.5386 margin 0.0000 train 81.70% 497.3 img/s | 10.05s lr 0.000544 peak 5.49 GiB scale 8192
+2026-12-14 11:34:21 | Task 1 epoch 20/40 CE 0.5253 margin 0.0000 train 81.66% 499.3 img/s | 10.01s lr 0.000505 peak 5.49 GiB scale 8192
+2026-12-14 11:34:31 | Task 1 epoch 21/40 CE 0.4997 margin 0.0000 train 83.02% 501.5 img/s | 9.97s lr 0.000467 peak 5.49 GiB scale 8192
+2026-12-14 11:34:41 | Task 1 epoch 22/40 CE 0.4595 margin 0.0000 train 84.10% 500.1 img/s | 10.00s lr 0.000428 peak 5.49 GiB scale 8192
+2026-12-14 11:34:51 | Task 1 epoch 23/40 CE 0.4378 margin 0.0000 train 85.24% 495.5 img/s | 10.09s lr 0.00039 peak 5.49 GiB scale 8192
+2026-12-14 11:35:01 | Task 1 epoch 24/40 CE 0.4036 margin 0.0000 train 86.08% 502.0 img/s | 9.96s lr 0.000353 peak 5.49 GiB scale 8192
+2026-12-14 11:35:11 | Task 1 epoch 25/40 CE 0.4017 margin 0.0000 train 86.20% 496.5 img/s | 10.07s lr 0.000316 peak 5.49 GiB scale 4096
+2026-12-14 11:35:21 | Task 1 epoch 26/40 CE 0.3732 margin 0.0000 train 87.18% 500.6 img/s | 9.99s lr 0.000281 peak 5.49 GiB scale 4096
+2026-12-14 11:35:31 | Task 1 epoch 27/40 CE 0.3500 margin 0.0000 train 88.50% 492.6 img/s | 10.15s lr 0.000247 peak 5.49 GiB scale 4096
+2026-12-14 11:35:41 | Task 1 epoch 28/40 CE 0.3386 margin 0.0000 train 88.50% 500.3 img/s | 9.99s lr 0.000214 peak 5.49 GiB scale 4096
+2026-12-14 11:35:51 | Task 1 epoch 29/40 CE 0.3074 margin 0.0000 train 89.40% 503.5 img/s | 9.93s lr 0.000184 peak 5.49 GiB scale 4096
+2026-12-14 11:36:01 | Task 1 epoch 30/40 CE 0.2917 margin 0.0000 train 90.54% 497.8 img/s | 10.04s lr 0.000155 peak 5.49 GiB scale 4096
+2026-12-14 11:36:11 | Task 1 epoch 31/40 CE 0.2875 margin 0.0000 train 90.04% 492.6 img/s | 10.15s lr 0.000129 peak 5.49 GiB scale 4096
+2026-12-14 11:36:21 | Task 1 epoch 32/40 CE 0.2636 margin 0.0000 train 91.32% 494.6 img/s | 10.11s lr 0.000105 peak 5.49 GiB scale 4096
+2026-12-14 11:36:31 | Task 1 epoch 33/40 CE 0.2689 margin 0.0000 train 90.98% 498.3 img/s | 10.03s lr 8.32e-05 peak 5.49 GiB scale 4096
+2026-12-14 11:36:41 | Task 1 epoch 34/40 CE 0.2408 margin 0.0000 train 92.30% 487.9 img/s | 10.25s lr 6.42e-05 peak 5.49 GiB scale 4096
+2026-12-14 11:36:52 | Task 1 epoch 35/40 CE 0.2403 margin 0.0000 train 91.72% 490.8 img/s | 10.19s lr 4.79e-05 peak 5.49 GiB scale 4096
+2026-12-14 11:37:02 | Task 1 epoch 36/40 CE 0.2295 margin 0.0000 train 92.52% 500.1 img/s | 10.00s lr 3.44e-05 peak 5.49 GiB scale 4096
+2026-12-14 11:37:12 | Task 1 epoch 37/40 CE 0.2239 margin 0.0000 train 92.76% 500.5 img/s | 9.99s lr 2.38e-05 peak 5.49 GiB scale 4096
+2026-12-14 11:37:22 | Task 1 epoch 38/40 CE 0.2177 margin 0.0000 train 92.92% 493.1 img/s | 10.14s lr 1.62e-05 peak 5.49 GiB scale 4096
+2026-12-14 11:37:32 | Task 1 epoch 39/40 CE 0.2197 margin 0.0000 train 92.82% 495.6 img/s | 10.09s lr 1.16e-05 peak 5.49 GiB scale 4096
+2026-12-14 11:37:42 | Task 1 epoch 40/40 CE 0.2064 margin 0.0000 train 93.56% 496.5 img/s | 10.07s lr 1e-05 peak 5.49 GiB scale 4096
+2026-12-14 11:37:43 | After 1 test 1: 75.30% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 11:37:43 | Elapsed 405.9s | frozen 27.78% | BWT 0.00 forgetting 0.00 pp
+2026-12-14 11:37:43 | Task 1 final avg 75.30%, new 2240 reused 0, alive 16
+2026-12-14 11:37:43 | Saved checkpoint.pt and results.json after task 1
+2026-12-14 11:37:43 | Task 2/10 | train 5000 test 1000 | cosine [0.9] | new channels/layer 4..9
+2026-12-14 11:37:54 | Task 2 epoch 1/40 CE 1.8128 margin 0.0040 train 38.76% 455.8 img/s | 10.97s lr 0.000999 peak 5.49 GiB scale 16384
+2026-12-14 11:38:05 | Task 2 epoch 2/40 CE 1.4400 margin 0.0002 train 50.82% 456.2 img/s | 10.96s lr 0.000994 peak 5.49 GiB scale 16384
+2026-12-14 11:38:16 | Task 2 epoch 3/40 CE 1.3314 margin 0.0002 train 54.38% 465.3 img/s | 10.74s lr 0.000986 peak 5.49 GiB scale 8192
+2026-12-14 11:38:27 | Task 2 epoch 4/40 CE 1.2489 margin 0.0001 train 56.52% 455.5 img/s | 10.98s lr 0.000976 peak 5.49 GiB scale 8192
+2026-12-14 11:38:38 | Task 2 epoch 5/40 CE 1.2180 margin 0.0001 train 58.10% 457.8 img/s | 10.92s lr 0.000963 peak 5.49 GiB scale 8192
+2026-12-14 11:38:49 | Task 2 epoch 6/40 CE 1.1879 margin 0.0001 train 58.66% 469.0 img/s | 10.66s lr 0.000946 peak 5.49 GiB scale 8192
+2026-12-14 11:38:59 | Task 2 epoch 7/40 CE 1.1631 margin 0.0001 train 59.14% 476.8 img/s | 10.49s lr 0.000927 peak 5.49 GiB scale 4096
+2026-12-14 11:39:10 | Task 2 epoch 8/40 CE 1.1316 margin 0.0000 train 61.60% 470.3 img/s | 10.63s lr 0.000906 peak 5.49 GiB scale 4096
+2026-12-14 11:39:20 | Task 2 epoch 9/40 CE 1.0986 margin 0.0004 train 62.54% 478.9 img/s | 10.44s lr 0.000882 peak 5.49 GiB scale 4096
+2026-12-14 11:39:31 | Task 2 epoch 10/40 CE 1.0636 margin 0.0001 train 64.16% 482.1 img/s | 10.37s lr 0.000855 peak 5.49 GiB scale 4096
+2026-12-14 11:39:41 | Task 2 epoch 11/40 CE 1.0398 margin 0.0001 train 64.34% 473.8 img/s | 10.55s lr 0.000827 peak 5.49 GiB scale 4096
+2026-12-14 11:39:51 | Task 2 epoch 12/40 CE 1.0414 margin 0.0000 train 64.18% 484.3 img/s | 10.32s lr 0.000796 peak 5.49 GiB scale 4096
+2026-12-14 11:40:02 | Task 2 epoch 13/40 CE 1.0024 margin 0.0001 train 65.42% 485.1 img/s | 10.31s lr 0.000764 peak 5.49 GiB scale 4096
+2026-12-14 11:40:12 | Task 2 epoch 14/40 CE 0.9751 margin 0.0000 train 66.38% 470.4 img/s | 10.63s lr 0.00073 peak 5.49 GiB scale 4096
+2026-12-14 11:40:23 | Task 2 epoch 15/40 CE 0.9682 margin 0.0003 train 66.00% 481.2 img/s | 10.39s lr 0.000695 peak 5.49 GiB scale 4096
+2026-12-14 11:40:33 | Task 2 epoch 16/40 CE 0.9331 margin 0.0003 train 67.96% 480.1 img/s | 10.41s lr 0.000658 peak 5.49 GiB scale 4096
+2026-12-14 11:40:44 | Task 2 epoch 17/40 CE 1.1177 margin 0.0000 train 61.66% 483.0 img/s | 10.35s lr 0.000621 peak 5.49 GiB scale 4096
+2026-12-14 11:40:54 | Task 2 epoch 18/40 CE 0.9350 margin 0.0000 train 68.22% 484.4 img/s | 10.32s lr 0.000583 peak 5.49 GiB scale 4096
+2026-12-14 11:41:04 | Task 2 epoch 19/40 CE 0.8994 margin 0.0000 train 69.52% 479.9 img/s | 10.42s lr 0.000544 peak 5.49 GiB scale 4096
+2026-12-14 11:41:15 | Task 2 epoch 20/40 CE 0.8925 margin 0.0000 train 69.54% 484.0 img/s | 10.33s lr 0.000505 peak 5.49 GiB scale 4096
+2026-12-14 11:41:25 | Task 2 epoch 21/40 CE 1.0315 margin 0.0000 train 65.38% 475.4 img/s | 10.52s lr 0.000467 peak 5.49 GiB scale 4096
+2026-12-14 11:41:36 | Task 2 epoch 22/40 CE 1.4476 margin 0.0000 train 50.86% 480.5 img/s | 10.41s lr 0.000428 peak 5.49 GiB scale 4096
+2026-12-14 11:41:46 | Task 2 epoch 23/40 CE 1.0908 margin 0.0000 train 62.24% 481.2 img/s | 10.39s lr 0.00039 peak 5.49 GiB scale 4096
+2026-12-14 11:41:56 | Task 2 epoch 24/40 CE 0.8555 margin 0.0001 train 70.30% 476.5 img/s | 10.49s lr 0.000353 peak 5.49 GiB scale 4096
+2026-12-14 11:42:07 | Task 2 epoch 25/40 CE 0.8285 margin 0.0000 train 71.60% 480.0 img/s | 10.42s lr 0.000316 peak 5.49 GiB scale 4096
+2026-12-14 11:42:17 | Task 2 epoch 26/40 CE 0.8327 margin 0.0000 train 71.10% 481.4 img/s | 10.39s lr 0.000281 peak 5.49 GiB scale 4096
+2026-12-14 11:42:28 | Task 2 epoch 27/40 CE 0.8377 margin 0.0000 train 71.46% 468.0 img/s | 10.68s lr 0.000247 peak 5.49 GiB scale 4096
+2026-12-14 11:42:38 | Task 2 epoch 28/40 CE 0.8435 margin 0.0000 train 70.72% 474.2 img/s | 10.54s lr 0.000214 peak 5.49 GiB scale 4096
+2026-12-14 11:42:49 | Task 2 epoch 29/40 CE 0.8369 margin 0.0000 train 70.64% 474.2 img/s | 10.54s lr 0.000184 peak 5.49 GiB scale 4096
+2026-12-14 11:42:59 | Task 2 epoch 30/40 CE 0.9039 margin 0.0000 train 69.38% 481.3 img/s | 10.39s lr 0.000155 peak 5.49 GiB scale 4096
+2026-12-14 11:43:10 | Task 2 epoch 31/40 CE 0.8210 margin 0.0000 train 71.84% 480.1 img/s | 10.41s lr 0.000129 peak 5.49 GiB scale 4096
+2026-12-14 11:43:20 | Task 2 epoch 32/40 CE 0.8158 margin 0.0000 train 72.36% 476.3 img/s | 10.50s lr 0.000105 peak 5.49 GiB scale 4096
+2026-12-14 11:43:31 | Task 2 epoch 33/40 CE 0.8359 margin 0.0000 train 71.10% 482.8 img/s | 10.36s lr 8.32e-05 peak 5.49 GiB scale 8192
+2026-12-14 11:43:41 | Task 2 epoch 34/40 CE 0.8217 margin 0.0000 train 71.80% 483.2 img/s | 10.35s lr 6.42e-05 peak 5.49 GiB scale 8192
+2026-12-14 11:43:51 | Task 2 epoch 35/40 CE 0.8708 margin 0.0000 train 70.36% 482.0 img/s | 10.37s lr 4.79e-05 peak 5.49 GiB scale 8192
+2026-12-14 11:44:02 | Task 2 epoch 36/40 CE 0.8386 margin 0.0000 train 71.44% 480.0 img/s | 10.42s lr 3.44e-05 peak 5.49 GiB scale 8192
+2026-12-14 11:44:12 | Task 2 epoch 37/40 CE 0.8150 margin 0.0000 train 72.00% 481.1 img/s | 10.39s lr 2.38e-05 peak 5.49 GiB scale 8192
+2026-12-14 11:44:23 | Task 2 epoch 38/40 CE 0.8101 margin 0.0000 train 72.38% 483.4 img/s | 10.34s lr 1.62e-05 peak 5.49 GiB scale 8192
+2026-12-14 11:44:33 | Task 2 epoch 39/40 CE 0.8094 margin 0.0000 train 72.10% 483.6 img/s | 10.34s lr 1.16e-05 peak 5.49 GiB scale 8192
+2026-12-14 11:44:43 | Task 2 epoch 40/40 CE 0.8248 margin 0.0000 train 71.90% 480.4 img/s | 10.41s lr 1e-05 peak 5.49 GiB scale 8192
+2026-12-14 11:44:44 | After 2 test 1: 75.30% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 11:44:44 | After 2 test 2: 62.60% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 11:44:44 | Elapsed 420.7s | frozen 30.18% | BWT 0.00 forgetting 0.00 pp
+2026-12-14 11:44:44 | Task 2 final avg 68.95%, new 194 reused 1020, alive 14
+2026-12-14 11:44:44 | Saved checkpoint.pt and results.json after task 2
+2026-12-14 11:44:44 | Task 3/10 | train 5000 test 1000 | cosine [0.8919, 0.9656] | new channels/layer 4..9
+2026-12-14 11:44:55 | Task 3 epoch 1/40 CE 1.7880 margin 0.0183 train 44.04% 468.3 img/s | 10.68s lr 0.000999 peak 5.49 GiB scale 16384
+2026-12-14 11:45:05 | Task 3 epoch 2/40 CE 1.3561 margin 0.0172 train 56.70% 476.5 img/s | 10.49s lr 0.000994 peak 5.49 GiB scale 16384
+2026-12-14 11:45:16 | Task 3 epoch 3/40 CE 1.1950 margin 0.0143 train 60.78% 477.1 img/s | 10.48s lr 0.000986 peak 5.49 GiB scale 16384
+2026-12-14 11:45:26 | Task 3 epoch 4/40 CE 1.1455 margin 0.0062 train 61.28% 475.4 img/s | 10.52s lr 0.000976 peak 5.49 GiB scale 4096
+2026-12-14 11:45:37 | Task 3 epoch 5/40 CE 1.1601 margin 0.0024 train 61.14% 472.1 img/s | 10.59s lr 0.000963 peak 5.49 GiB scale 4096
+2026-12-14 11:45:47 | Task 3 epoch 6/40 CE 1.0853 margin 0.0009 train 63.44% 477.4 img/s | 10.47s lr 0.000946 peak 5.49 GiB scale 4096
+2026-12-14 11:45:58 | Task 3 epoch 7/40 CE 1.0321 margin 0.0008 train 65.88% 472.4 img/s | 10.58s lr 0.000927 peak 5.49 GiB scale 4096
+2026-12-14 11:46:09 | Task 3 epoch 8/40 CE 1.0166 margin 0.0006 train 65.66% 463.6 img/s | 10.79s lr 0.000906 peak 5.49 GiB scale 4096
+2026-12-14 11:46:20 | Task 3 epoch 9/40 CE 1.0038 margin 0.0020 train 66.72% 463.3 img/s | 10.79s lr 0.000882 peak 5.49 GiB scale 4096
+2026-12-14 11:46:30 | Task 3 epoch 10/40 CE 0.9447 margin 0.0019 train 68.70% 464.2 img/s | 10.77s lr 0.000855 peak 5.49 GiB scale 4096
+2026-12-14 11:46:41 | Task 3 epoch 11/40 CE 0.9340 margin 0.0040 train 68.96% 467.4 img/s | 10.70s lr 0.000827 peak 5.49 GiB scale 4096
+2026-12-14 11:46:52 | Task 3 epoch 12/40 CE 0.9678 margin 0.0006 train 68.10% 465.3 img/s | 10.75s lr 0.000796 peak 5.49 GiB scale 4096
+2026-12-14 11:47:03 | Task 3 epoch 13/40 CE 0.8849 margin 0.0007 train 69.74% 454.0 img/s | 11.01s lr 0.000764 peak 5.49 GiB scale 4096
+2026-12-14 11:47:14 | Task 3 epoch 14/40 CE 0.8817 margin 0.0007 train 69.90% 460.3 img/s | 10.86s lr 0.00073 peak 5.49 GiB scale 4096
+2026-12-14 11:47:25 | Task 3 epoch 15/40 CE 0.8679 margin 0.0003 train 70.24% 459.5 img/s | 10.88s lr 0.000695 peak 5.49 GiB scale 4096
+2026-12-14 11:47:35 | Task 3 epoch 16/40 CE 0.8303 margin 0.0001 train 72.58% 456.6 img/s | 10.95s lr 0.000658 peak 5.49 GiB scale 4096
+2026-12-14 11:47:46 | Task 3 epoch 17/40 CE 0.7990 margin 0.0002 train 72.76% 459.4 img/s | 10.88s lr 0.000621 peak 5.49 GiB scale 4096
+2026-12-14 11:47:57 | Task 3 epoch 18/40 CE 0.7633 margin 0.0010 train 74.18% 459.2 img/s | 10.89s lr 0.000583 peak 5.49 GiB scale 4096
+2026-12-14 11:48:08 | Task 3 epoch 19/40 CE 0.7629 margin 0.0009 train 74.36% 465.9 img/s | 10.73s lr 0.000544 peak 5.49 GiB scale 4096
+2026-12-14 11:48:19 | Task 3 epoch 20/40 CE 0.7755 margin 0.0002 train 74.06% 467.5 img/s | 10.69s lr 0.000505 peak 5.49 GiB scale 4096
+2026-12-14 11:48:30 | Task 3 epoch 21/40 CE 0.7474 margin 0.0001 train 75.00% 459.3 img/s | 10.89s lr 0.000467 peak 5.49 GiB scale 4096
+2026-12-14 11:48:40 | Task 3 epoch 22/40 CE 0.7314 margin 0.0007 train 75.90% 465.4 img/s | 10.74s lr 0.000428 peak 5.49 GiB scale 4096
+2026-12-14 11:48:51 | Task 3 epoch 23/40 CE 0.7228 margin 0.0002 train 75.44% 465.1 img/s | 10.75s lr 0.00039 peak 5.49 GiB scale 4096
+2026-12-14 11:49:02 | Task 3 epoch 24/40 CE 0.7038 margin 0.0005 train 76.44% 462.4 img/s | 10.81s lr 0.000353 peak 5.49 GiB scale 4096
+2026-12-14 11:49:12 | Task 3 epoch 25/40 CE 0.6918 margin 0.0006 train 76.92% 469.9 img/s | 10.64s lr 0.000316 peak 5.49 GiB scale 4096
+2026-12-14 11:49:23 | Task 3 epoch 26/40 CE 0.7082 margin 0.0002 train 76.08% 470.5 img/s | 10.63s lr 0.000281 peak 5.49 GiB scale 4096
+2026-12-14 11:49:34 | Task 3 epoch 27/40 CE 0.6840 margin 0.0004 train 77.00% 470.5 img/s | 10.63s lr 0.000247 peak 5.49 GiB scale 4096
+2026-12-14 11:49:44 | Task 3 epoch 28/40 CE 0.7005 margin 0.0003 train 76.50% 467.7 img/s | 10.69s lr 0.000214 peak 5.49 GiB scale 4096
+2026-12-14 11:49:55 | Task 3 epoch 29/40 CE 0.6757 margin 0.0001 train 77.90% 466.1 img/s | 10.73s lr 0.000184 peak 5.49 GiB scale 8192
+2026-12-14 11:50:06 | Task 3 epoch 30/40 CE 0.6703 margin 0.0001 train 77.66% 470.8 img/s | 10.62s lr 0.000155 peak 5.49 GiB scale 8192
+2026-12-14 11:50:16 | Task 3 epoch 31/40 CE 0.6793 margin 0.0001 train 77.30% 470.7 img/s | 10.62s lr 0.000129 peak 5.49 GiB scale 8192
+2026-12-14 11:50:27 | Task 3 epoch 32/40 CE 0.6654 margin 0.0001 train 77.56% 466.3 img/s | 10.72s lr 0.000105 peak 5.49 GiB scale 8192
+2026-12-14 11:50:38 | Task 3 epoch 33/40 CE 0.6502 margin 0.0000 train 78.28% 465.8 img/s | 10.73s lr 8.32e-05 peak 5.49 GiB scale 8192
+2026-12-14 11:50:49 | Task 3 epoch 34/40 CE 0.6450 margin 0.0000 train 78.44% 451.0 img/s | 11.09s lr 6.42e-05 peak 5.49 GiB scale 8192
+2026-12-14 11:51:00 | Task 3 epoch 35/40 CE 0.6364 margin 0.0000 train 79.10% 450.5 img/s | 11.10s lr 4.79e-05 peak 5.49 GiB scale 8192
+2026-12-14 11:51:11 | Task 3 epoch 36/40 CE 0.6364 margin 0.0000 train 78.70% 437.8 img/s | 11.42s lr 3.44e-05 peak 5.49 GiB scale 8192
+2026-12-14 11:51:23 | Task 3 epoch 37/40 CE 0.6381 margin 0.0000 train 78.62% 441.7 img/s | 11.32s lr 2.38e-05 peak 5.49 GiB scale 8192
+2026-12-14 11:51:34 | Task 3 epoch 38/40 CE 0.6461 margin 0.0000 train 78.36% 439.9 img/s | 11.37s lr 1.62e-05 peak 5.49 GiB scale 8192
+2026-12-14 11:51:45 | Task 3 epoch 39/40 CE 0.6321 margin 0.0000 train 78.52% 445.3 img/s | 11.23s lr 1.16e-05 peak 5.49 GiB scale 8192
+2026-12-14 11:51:56 | Task 3 epoch 40/40 CE 0.6211 margin 0.0000 train 79.24% 450.7 img/s | 11.09s lr 1e-05 peak 5.49 GiB scale 4096
+2026-12-14 11:51:57 | After 3 test 1: 75.30% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 11:51:57 | After 3 test 2: 62.60% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 11:51:58 | After 3 test 3: 71.70% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 11:51:58 | Elapsed 433.5s | frozen 33.01% | BWT 0.00 forgetting 0.00 pp
+2026-12-14 11:51:58 | Task 3 final avg 69.87%, new 228 reused 1452, alive 18
+2026-12-14 11:51:58 | Saved checkpoint.pt and results.json after task 3
+2026-12-14 11:51:58 | Task 4/10 | train 5000 test 1000 | cosine [0.7551, 0.9739, 0.971] | new channels/layer 4..10
+2026-12-14 11:52:09 | Task 4 epoch 1/40 CE 1.7643 margin 0.0049 train 42.42% 437.4 img/s | 11.43s lr 0.000999 peak 5.49 GiB scale 16384
+2026-12-14 11:52:21 | Task 4 epoch 2/40 CE 1.4067 margin 0.0264 train 53.82% 437.1 img/s | 11.44s lr 0.000994 peak 5.49 GiB scale 16384
+2026-12-14 11:52:32 | Task 4 epoch 3/40 CE 1.2686 margin 0.0114 train 58.12% 439.4 img/s | 11.38s lr 0.000986 peak 5.49 GiB scale 8192
+2026-12-14 11:52:43 | Task 4 epoch 4/40 CE 1.1479 margin 0.0048 train 61.82% 439.1 img/s | 11.39s lr 0.000976 peak 5.49 GiB scale 8192
+2026-12-14 11:52:55 | Task 4 epoch 5/40 CE 1.0961 margin 0.0028 train 63.60% 449.8 img/s | 11.12s lr 0.000963 peak 5.49 GiB scale 8192
+2026-12-14 11:53:06 | Task 4 epoch 6/40 CE 1.0385 margin 0.0030 train 64.98% 449.8 img/s | 11.12s lr 0.000946 peak 5.49 GiB scale 8192
+2026-12-14 11:53:17 | Task 4 epoch 7/40 CE 1.0019 margin 0.0025 train 66.06% 450.8 img/s | 11.09s lr 0.000927 peak 5.49 GiB scale 8192
+2026-12-14 11:53:28 | Task 4 epoch 8/40 CE 1.0105 margin 0.0028 train 66.36% 445.1 img/s | 11.23s lr 0.000906 peak 5.49 GiB scale 8192
+2026-12-14 11:53:39 | Task 4 epoch 9/40 CE 1.0172 margin 0.0055 train 65.98% 446.0 img/s | 11.21s lr 0.000882 peak 5.49 GiB scale 8192
+2026-12-14 11:53:50 | Task 4 epoch 10/40 CE 0.9913 margin 0.0026 train 66.66% 449.6 img/s | 11.12s lr 0.000855 peak 5.49 GiB scale 8192
+2026-12-14 11:54:01 | Task 4 epoch 11/40 CE 0.9592 margin 0.0011 train 68.50% 450.7 img/s | 11.10s lr 0.000827 peak 5.49 GiB scale 8192
+2026-12-14 11:54:13 | Task 4 epoch 12/40 CE 0.9751 margin 0.0023 train 66.70% 447.1 img/s | 11.18s lr 0.000796 peak 5.49 GiB scale 8192
+2026-12-14 11:54:24 | Task 4 epoch 13/40 CE 0.9877 margin 0.0029 train 66.14% 451.6 img/s | 11.07s lr 0.000764 peak 5.49 GiB scale 8192
+2026-12-14 11:54:35 | Task 4 epoch 14/40 CE 0.9645 margin 0.0014 train 67.52% 448.3 img/s | 11.15s lr 0.00073 peak 5.49 GiB scale 4096
+2026-12-14 11:54:46 | Task 4 epoch 15/40 CE 0.9933 margin 0.0008 train 66.10% 436.3 img/s | 11.46s lr 0.000695 peak 5.49 GiB scale 4096
+2026-12-14 11:54:58 | Task 4 epoch 16/40 CE 0.9729 margin 0.0029 train 67.28% 436.5 img/s | 11.46s lr 0.000658 peak 5.49 GiB scale 4096
+2026-12-14 11:55:09 | Task 4 epoch 17/40 CE 0.9625 margin 0.0017 train 68.06% 434.2 img/s | 11.52s lr 0.000621 peak 5.49 GiB scale 4096
+2026-12-14 11:55:20 | Task 4 epoch 18/40 CE 0.9572 margin 0.0110 train 67.68% 449.8 img/s | 11.12s lr 0.000583 peak 5.49 GiB scale 4096
+2026-12-14 11:55:32 | Task 4 epoch 19/40 CE 0.9156 margin 0.0016 train 69.16% 451.5 img/s | 11.07s lr 0.000544 peak 5.49 GiB scale 4096
+2026-12-14 11:55:43 | Task 4 epoch 20/40 CE 0.8766 margin 0.0014 train 70.32% 447.9 img/s | 11.16s lr 0.000505 peak 5.49 GiB scale 4096
+2026-12-14 11:55:54 | Task 4 epoch 21/40 CE 0.8585 margin 0.0009 train 71.36% 456.6 img/s | 10.95s lr 0.000467 peak 5.49 GiB scale 4096
+2026-12-14 11:56:05 | Task 4 epoch 22/40 CE 0.8431 margin 0.0009 train 71.52% 453.2 img/s | 11.03s lr 0.000428 peak 5.49 GiB scale 4096
+2026-12-14 11:56:16 | Task 4 epoch 23/40 CE 0.8084 margin 0.0005 train 72.82% 453.1 img/s | 11.03s lr 0.00039 peak 5.49 GiB scale 4096
+2026-12-14 11:56:27 | Task 4 epoch 24/40 CE 0.8887 margin 0.0006 train 70.58% 427.4 img/s | 11.70s lr 0.000353 peak 5.49 GiB scale 4096
+2026-12-14 11:56:39 | Task 4 epoch 25/40 CE 0.8139 margin 0.0006 train 72.90% 434.0 img/s | 11.52s lr 0.000316 peak 5.49 GiB scale 4096
+2026-12-14 11:56:50 | Task 4 epoch 26/40 CE 0.7836 margin 0.0004 train 74.24% 435.0 img/s | 11.49s lr 0.000281 peak 5.49 GiB scale 4096
+2026-12-14 11:57:02 | Task 4 epoch 27/40 CE 0.7822 margin 0.0005 train 73.82% 436.9 img/s | 11.44s lr 0.000247 peak 5.49 GiB scale 4096
+2026-12-14 11:57:13 | Task 4 epoch 28/40 CE 0.7515 margin 0.0005 train 74.72% 454.3 img/s | 11.01s lr 0.000214 peak 5.49 GiB scale 4096
+2026-12-14 11:57:24 | Task 4 epoch 29/40 CE 0.8361 margin 0.0004 train 71.36% 443.8 img/s | 11.27s lr 0.000184 peak 5.49 GiB scale 4096
+2026-12-14 11:57:35 | Task 4 epoch 30/40 CE 0.8537 margin 0.0001 train 71.94% 448.9 img/s | 11.14s lr 0.000155 peak 5.49 GiB scale 4096
+2026-12-14 11:57:47 | Task 4 epoch 31/40 CE 0.8432 margin 0.0001 train 71.76% 425.9 img/s | 11.74s lr 0.000129 peak 5.49 GiB scale 4096
+2026-12-14 11:57:59 | Task 4 epoch 32/40 CE 0.7926 margin 0.0000 train 74.46% 417.1 img/s | 11.99s lr 0.000105 peak 5.49 GiB scale 4096
+2026-12-14 11:58:11 | Task 4 epoch 33/40 CE 0.7788 margin 0.0004 train 74.06% 415.7 img/s | 12.03s lr 8.32e-05 peak 5.49 GiB scale 4096
+2026-12-14 11:58:23 | Task 4 epoch 34/40 CE 0.7733 margin 0.0000 train 74.36% 410.2 img/s | 12.19s lr 6.42e-05 peak 5.49 GiB scale 4096
+2026-12-14 11:58:35 | Task 4 epoch 35/40 CE 0.8279 margin 0.0000 train 72.24% 413.4 img/s | 12.09s lr 4.79e-05 peak 5.49 GiB scale 4096
+2026-12-14 11:58:47 | Task 4 epoch 36/40 CE 0.8092 margin 0.0000 train 72.48% 412.8 img/s | 12.11s lr 3.44e-05 peak 5.49 GiB scale 4096
+2026-12-14 11:59:00 | Task 4 epoch 37/40 CE 0.7984 margin 0.0000 train 73.50% 391.7 img/s | 12.77s lr 2.38e-05 peak 5.49 GiB scale 4096
+2026-12-14 11:59:14 | Task 4 epoch 38/40 CE 0.7734 margin 0.0000 train 73.62% 372.2 img/s | 13.43s lr 1.62e-05 peak 5.49 GiB scale 4096
+2026-12-14 11:59:27 | Task 4 epoch 39/40 CE 0.7731 margin 0.0000 train 73.94% 376.2 img/s | 13.29s lr 1.16e-05 peak 5.49 GiB scale 4096
+2026-12-14 11:59:40 | Task 4 epoch 40/40 CE 0.7745 margin 0.0000 train 74.30% 379.0 img/s | 13.19s lr 1e-05 peak 5.49 GiB scale 8192
+2026-12-14 11:59:41 | After 4 test 1: 75.30% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 11:59:41 | After 4 test 2: 62.60% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 11:59:41 | After 4 test 3: 71.70% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 11:59:42 | After 4 test 4: 66.10% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 11:59:42 | Elapsed 463.8s | frozen 36.71% | BWT 0.00 forgetting 0.00 pp
+2026-12-14 11:59:42 | Task 4 final avg 68.93%, new 298 reused 1816, alive 22
+2026-12-14 11:59:42 | Saved checkpoint.pt and results.json after task 4
+2026-12-14 11:59:42 | Task 5/10 | train 5000 test 1000 | cosine [0.8402, 0.9748, 0.968, 0.9809] | new channels/layer 4..11
+2026-12-14 11:59:55 | Task 5 epoch 1/40 CE 1.6195 margin 0.0069 train 52.36% 374.8 img/s | 13.34s lr 0.000999 peak 5.49 GiB scale 32768
+2026-12-14 12:00:08 | Task 5 epoch 2/40 CE 1.1673 margin 0.0062 train 64.18% 381.4 img/s | 13.11s lr 0.000994 peak 5.49 GiB scale 16384
+2026-12-14 12:00:21 | Task 5 epoch 3/40 CE 1.0353 margin 0.0059 train 66.64% 388.0 img/s | 12.89s lr 0.000986 peak 5.49 GiB scale 16384
+2026-12-14 12:00:35 | Task 5 epoch 4/40 CE 0.9377 margin 0.0026 train 68.78% 368.2 img/s | 13.58s lr 0.000976 peak 5.49 GiB scale 8192
+2026-12-14 12:00:48 | Task 5 epoch 5/40 CE 0.8760 margin 0.0018 train 71.06% 373.5 img/s | 13.39s lr 0.000963 peak 5.49 GiB scale 8192
+2026-12-14 12:01:02 | Task 5 epoch 6/40 CE 0.8500 margin 0.0024 train 71.92% 369.2 img/s | 13.54s lr 0.000946 peak 5.49 GiB scale 8192
+2026-12-14 12:01:15 | Task 5 epoch 7/40 CE 0.8091 margin 0.0018 train 73.30% 375.7 img/s | 13.31s lr 0.000927 peak 5.49 GiB scale 8192
+2026-12-14 12:01:28 | Task 5 epoch 8/40 CE 0.7712 margin 0.0016 train 73.48% 374.1 img/s | 13.37s lr 0.000906 peak 5.49 GiB scale 8192
+2026-12-14 12:01:42 | Task 5 epoch 9/40 CE 0.7699 margin 0.0012 train 74.10% 369.3 img/s | 13.54s lr 0.000882 peak 5.49 GiB scale 8192
+2026-12-14 12:01:55 | Task 5 epoch 10/40 CE 0.7725 margin 0.0028 train 73.86% 381.3 img/s | 13.11s lr 0.000855 peak 5.49 GiB scale 8192
+2026-12-14 12:02:09 | Task 5 epoch 11/40 CE 0.7413 margin 0.0032 train 75.20% 367.4 img/s | 13.61s lr 0.000827 peak 5.49 GiB scale 8192
+2026-12-14 12:02:22 | Task 5 epoch 12/40 CE 0.6903 margin 0.0009 train 76.38% 366.4 img/s | 13.65s lr 0.000796 peak 5.49 GiB scale 8192
+2026-12-14 12:02:36 | Task 5 epoch 13/40 CE 0.6771 margin 0.0007 train 76.62% 370.8 img/s | 13.48s lr 0.000764 peak 5.49 GiB scale 8192
+2026-12-14 12:02:49 | Task 5 epoch 14/40 CE 0.6993 margin 0.0007 train 76.32% 377.8 img/s | 13.23s lr 0.00073 peak 5.49 GiB scale 8192
+2026-12-14 12:03:02 | Task 5 epoch 15/40 CE 0.6562 margin 0.0007 train 77.10% 376.8 img/s | 13.27s lr 0.000695 peak 5.49 GiB scale 8192
+2026-12-14 12:03:15 | Task 5 epoch 16/40 CE 0.6463 margin 0.0007 train 77.80% 378.4 img/s | 13.21s lr 0.000658 peak 5.49 GiB scale 8192
+2026-12-14 12:03:29 | Task 5 epoch 17/40 CE 0.6231 margin 0.0009 train 79.22% 383.2 img/s | 13.05s lr 0.000621 peak 5.49 GiB scale 8192
+2026-12-14 12:03:41 | Task 5 epoch 18/40 CE 0.6000 margin 0.0003 train 79.72% 386.0 img/s | 12.95s lr 0.000583 peak 5.49 GiB scale 4096
+2026-12-14 12:03:55 | Task 5 epoch 19/40 CE 0.5927 margin 0.0003 train 80.28% 378.0 img/s | 13.23s lr 0.000544 peak 5.49 GiB scale 4096
+2026-12-14 12:04:08 | Task 5 epoch 20/40 CE 0.5737 margin 0.0000 train 80.26% 382.4 img/s | 13.08s lr 0.000505 peak 5.49 GiB scale 4096
+2026-12-14 12:04:21 | Task 5 epoch 21/40 CE 0.5651 margin 0.0002 train 80.54% 381.6 img/s | 13.10s lr 0.000467 peak 5.49 GiB scale 4096
+2026-12-14 12:04:34 | Task 5 epoch 22/40 CE 0.5674 margin 0.0001 train 80.42% 374.1 img/s | 13.36s lr 0.000428 peak 5.49 GiB scale 4096
+2026-12-14 12:04:47 | Task 5 epoch 23/40 CE 0.5454 margin 0.0001 train 81.40% 386.5 img/s | 12.94s lr 0.00039 peak 5.49 GiB scale 4096
+2026-12-14 12:05:01 | Task 5 epoch 24/40 CE 0.5435 margin 0.0002 train 81.54% 371.7 img/s | 13.45s lr 0.000353 peak 5.49 GiB scale 4096
+2026-12-14 12:05:14 | Task 5 epoch 25/40 CE 0.5400 margin 0.0000 train 81.64% 369.9 img/s | 13.52s lr 0.000316 peak 5.49 GiB scale 4096
+2026-12-14 12:05:28 | Task 5 epoch 26/40 CE 0.5165 margin 0.0001 train 82.36% 366.3 img/s | 13.65s lr 0.000281 peak 5.49 GiB scale 4096
+2026-12-14 12:05:41 | Task 5 epoch 27/40 CE 0.4961 margin 0.0001 train 83.58% 380.9 img/s | 13.13s lr 0.000247 peak 5.49 GiB scale 4096
+2026-12-14 12:05:55 | Task 5 epoch 28/40 CE 0.4982 margin 0.0003 train 82.80% 363.8 img/s | 13.74s lr 0.000214 peak 5.49 GiB scale 4096
+2026-12-14 12:06:08 | Task 5 epoch 29/40 CE 0.5286 margin 0.0000 train 82.20% 378.9 img/s | 13.20s lr 0.000184 peak 5.49 GiB scale 4096
+2026-12-14 12:06:21 | Task 5 epoch 30/40 CE 0.5107 margin 0.0000 train 82.38% 383.1 img/s | 13.05s lr 0.000155 peak 5.49 GiB scale 4096
+2026-12-14 12:06:34 | Task 5 epoch 31/40 CE 0.4804 margin 0.0000 train 83.92% 389.2 img/s | 12.85s lr 0.000129 peak 5.49 GiB scale 4096
+2026-12-14 12:06:47 | Task 5 epoch 32/40 CE 0.4801 margin 0.0000 train 83.90% 386.3 img/s | 12.94s lr 0.000105 peak 5.49 GiB scale 4096
+2026-12-14 12:06:58 | Task 5 epoch 33/40 CE 0.4810 margin 0.0000 train 83.70% 426.0 img/s | 11.74s lr 8.32e-05 peak 5.49 GiB scale 4096
+2026-12-14 12:07:11 | Task 5 epoch 34/40 CE 0.4837 margin 0.0000 train 84.08% 413.0 img/s | 12.11s lr 6.42e-05 peak 5.49 GiB scale 4096
+2026-12-14 12:07:22 | Task 5 epoch 35/40 CE 0.4636 margin 0.0000 train 84.26% 449.6 img/s | 11.12s lr 4.79e-05 peak 5.49 GiB scale 4096
+2026-12-14 12:07:33 | Task 5 epoch 36/40 CE 0.4496 margin 0.0000 train 84.74% 445.1 img/s | 11.23s lr 3.44e-05 peak 5.49 GiB scale 4096
+2026-12-14 12:07:44 | Task 5 epoch 37/40 CE 0.4731 margin 0.0000 train 83.84% 436.3 img/s | 11.46s lr 2.38e-05 peak 5.49 GiB scale 4096
+2026-12-14 12:07:56 | Task 5 epoch 38/40 CE 0.4710 margin 0.0000 train 84.22% 444.3 img/s | 11.25s lr 1.62e-05 peak 5.49 GiB scale 4096
+2026-12-14 12:08:07 | Task 5 epoch 39/40 CE 0.4583 margin 0.0000 train 84.50% 436.2 img/s | 11.46s lr 1.16e-05 peak 5.49 GiB scale 4096
+2026-12-14 12:08:18 | Task 5 epoch 40/40 CE 0.4683 margin 0.0000 train 83.94% 439.4 img/s | 11.38s lr 1e-05 peak 5.49 GiB scale 4096
+2026-12-14 12:08:19 | After 5 test 1: 75.30% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:08:19 | After 5 test 2: 62.60% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:08:20 | After 5 test 3: 71.70% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:08:20 | After 5 test 4: 66.10% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:08:20 | After 5 test 5: 72.20% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:08:20 | Elapsed 518.5s | frozen 40.55% | BWT 0.00 forgetting 0.00 pp
+2026-12-14 12:08:20 | Task 5 final avg 69.58%, new 310 reused 1836, alive 21
+2026-12-14 12:08:20 | Saved checkpoint.pt and results.json after task 5
+2026-12-14 12:08:21 | Task 6/10 | train 5000 test 1000 | cosine [0.7802, 0.97, 0.9654, 0.9829, 0.9534] | new channels/layer 5..13
+2026-12-14 12:08:32 | Task 6 epoch 1/40 CE 1.6077 margin 0.0069 train 48.82% 422.1 img/s | 11.85s lr 0.000999 peak 5.49 GiB scale 16384
+2026-12-14 12:08:44 | Task 6 epoch 2/40 CE 1.1411 margin 0.0060 train 59.62% 438.8 img/s | 11.40s lr 0.000994 peak 5.49 GiB scale 16384
+2026-12-14 12:08:55 | Task 6 epoch 3/40 CE 1.0363 margin 0.0068 train 62.70% 436.4 img/s | 11.46s lr 0.000986 peak 5.49 GiB scale 16384
+2026-12-14 12:09:07 | Task 6 epoch 4/40 CE 0.9944 margin 0.0082 train 63.94% 440.7 img/s | 11.35s lr 0.000976 peak 5.49 GiB scale 16384
+2026-12-14 12:09:18 | Task 6 epoch 5/40 CE 0.9436 margin 0.0094 train 66.56% 420.4 img/s | 11.89s lr 0.000963 peak 5.49 GiB scale 16384
+2026-12-14 12:09:30 | Task 6 epoch 6/40 CE 0.8836 margin 0.0071 train 67.46% 422.9 img/s | 11.82s lr 0.000946 peak 5.49 GiB scale 16384
+2026-12-14 12:09:42 | Task 6 epoch 7/40 CE 0.8632 margin 0.0077 train 69.12% 428.2 img/s | 11.68s lr 0.000927 peak 5.49 GiB scale 16384
+2026-12-14 12:09:54 | Task 6 epoch 8/40 CE 0.8091 margin 0.0062 train 70.54% 429.3 img/s | 11.65s lr 0.000906 peak 5.49 GiB scale 8192
+2026-12-14 12:10:05 | Task 6 epoch 9/40 CE 0.7797 margin 0.0057 train 71.26% 434.7 img/s | 11.50s lr 0.000882 peak 5.49 GiB scale 8192
+2026-12-14 12:10:17 | Task 6 epoch 10/40 CE 0.7270 margin 0.0060 train 73.82% 428.0 img/s | 11.68s lr 0.000855 peak 5.49 GiB scale 8192
+2026-12-14 12:10:28 | Task 6 epoch 11/40 CE 0.7217 margin 0.0054 train 73.98% 435.3 img/s | 11.49s lr 0.000827 peak 5.49 GiB scale 8192
+2026-12-14 12:10:40 | Task 6 epoch 12/40 CE 0.6867 margin 0.0056 train 75.38% 441.7 img/s | 11.32s lr 0.000796 peak 5.49 GiB scale 8192
+2026-12-14 12:10:51 | Task 6 epoch 13/40 CE 0.6725 margin 0.0056 train 75.86% 450.2 img/s | 11.11s lr 0.000764 peak 5.49 GiB scale 8192
+2026-12-14 12:11:02 | Task 6 epoch 14/40 CE 0.6529 margin 0.0051 train 75.86% 450.7 img/s | 11.09s lr 0.00073 peak 5.49 GiB scale 8192
+2026-12-14 12:11:13 | Task 6 epoch 15/40 CE 0.6323 margin 0.0047 train 77.76% 450.1 img/s | 11.11s lr 0.000695 peak 5.49 GiB scale 8192
+2026-12-14 12:11:24 | Task 6 epoch 16/40 CE 0.6333 margin 0.0059 train 76.66% 453.6 img/s | 11.02s lr 0.000658 peak 5.49 GiB scale 8192
+2026-12-14 12:11:35 | Task 6 epoch 17/40 CE 0.6233 margin 0.0058 train 77.34% 449.2 img/s | 11.13s lr 0.000621 peak 5.49 GiB scale 8192
+2026-12-14 12:11:46 | Task 6 epoch 18/40 CE 0.5992 margin 0.0055 train 78.72% 450.9 img/s | 11.09s lr 0.000583 peak 5.49 GiB scale 8192
+2026-12-14 12:11:57 | Task 6 epoch 19/40 CE 0.5745 margin 0.0055 train 79.38% 446.5 img/s | 11.20s lr 0.000544 peak 5.49 GiB scale 8192
+2026-12-14 12:12:08 | Task 6 epoch 20/40 CE 0.5528 margin 0.0055 train 80.18% 449.4 img/s | 11.12s lr 0.000505 peak 5.49 GiB scale 8192
+2026-12-14 12:12:20 | Task 6 epoch 21/40 CE 0.5723 margin 0.0052 train 79.64% 446.2 img/s | 11.21s lr 0.000467 peak 5.49 GiB scale 8192
+2026-12-14 12:12:31 | Task 6 epoch 22/40 CE 0.5402 margin 0.0052 train 80.66% 445.7 img/s | 11.22s lr 0.000428 peak 5.49 GiB scale 8192
+2026-12-14 12:12:42 | Task 6 epoch 23/40 CE 0.5534 margin 0.0051 train 80.34% 445.3 img/s | 11.23s lr 0.00039 peak 5.49 GiB scale 8192
+2026-12-14 12:12:53 | Task 6 epoch 24/40 CE 0.5207 margin 0.0049 train 81.80% 447.2 img/s | 11.18s lr 0.000353 peak 5.49 GiB scale 8192
+2026-12-14 12:13:05 | Task 6 epoch 25/40 CE 0.5132 margin 0.0048 train 81.14% 443.1 img/s | 11.28s lr 0.000316 peak 5.49 GiB scale 4096
+2026-12-14 12:13:16 | Task 6 epoch 26/40 CE 0.5130 margin 0.0047 train 81.50% 442.7 img/s | 11.29s lr 0.000281 peak 5.49 GiB scale 4096
+2026-12-14 12:13:27 | Task 6 epoch 27/40 CE 0.4907 margin 0.0047 train 82.42% 451.4 img/s | 11.08s lr 0.000247 peak 5.49 GiB scale 4096
+2026-12-14 12:13:38 | Task 6 epoch 28/40 CE 0.4802 margin 0.0046 train 83.12% 446.7 img/s | 11.19s lr 0.000214 peak 5.49 GiB scale 4096
+2026-12-14 12:13:49 | Task 6 epoch 29/40 CE 0.4718 margin 0.0045 train 82.88% 446.6 img/s | 11.20s lr 0.000184 peak 5.49 GiB scale 4096
+2026-12-14 12:14:01 | Task 6 epoch 30/40 CE 0.4620 margin 0.0045 train 83.42% 446.9 img/s | 11.19s lr 0.000155 peak 5.49 GiB scale 4096
+2026-12-14 12:14:12 | Task 6 epoch 31/40 CE 0.4703 margin 0.0044 train 83.12% 442.6 img/s | 11.30s lr 0.000129 peak 5.49 GiB scale 4096
+2026-12-14 12:14:23 | Task 6 epoch 32/40 CE 0.4615 margin 0.0044 train 83.88% 432.3 img/s | 11.57s lr 0.000105 peak 5.49 GiB scale 4096
+2026-12-14 12:14:35 | Task 6 epoch 33/40 CE 0.4682 margin 0.0044 train 83.38% 447.7 img/s | 11.17s lr 8.32e-05 peak 5.49 GiB scale 4096
+2026-12-14 12:14:46 | Task 6 epoch 34/40 CE 0.4545 margin 0.0044 train 84.14% 443.2 img/s | 11.28s lr 6.42e-05 peak 5.49 GiB scale 4096
+2026-12-14 12:14:57 | Task 6 epoch 35/40 CE 0.4476 margin 0.0043 train 84.08% 449.4 img/s | 11.12s lr 4.79e-05 peak 5.49 GiB scale 4096
+2026-12-14 12:15:08 | Task 6 epoch 36/40 CE 0.4483 margin 0.0044 train 83.86% 448.2 img/s | 11.16s lr 3.44e-05 peak 5.49 GiB scale 4096
+2026-12-14 12:15:20 | Task 6 epoch 37/40 CE 0.4588 margin 0.0043 train 83.60% 440.7 img/s | 11.35s lr 2.38e-05 peak 5.49 GiB scale 4096
+2026-12-14 12:15:31 | Task 6 epoch 38/40 CE 0.4488 margin 0.0043 train 84.02% 439.6 img/s | 11.37s lr 1.62e-05 peak 5.49 GiB scale 4096
+2026-12-14 12:15:42 | Task 6 epoch 39/40 CE 0.4417 margin 0.0043 train 84.18% 439.9 img/s | 11.37s lr 1.16e-05 peak 5.49 GiB scale 4096
+2026-12-14 12:15:53 | Task 6 epoch 40/40 CE 0.4505 margin 0.0043 train 84.18% 448.9 img/s | 11.14s lr 1e-05 peak 5.49 GiB scale 4096
+2026-12-14 12:15:54 | After 6 test 1: 75.30% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:15:54 | After 6 test 2: 62.60% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:15:54 | After 6 test 3: 71.70% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:15:55 | After 6 test 4: 66.10% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:15:55 | After 6 test 5: 71.10% | Jaccard channels 0.9040 edges 0.7674
+2026-12-14 12:15:55 | After 6 test 6: 75.10% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:15:55 | Elapsed 455.0s | frozen 44.48% | BWT -0.22 forgetting 0.22 pp
+2026-12-14 12:15:55 | Task 6 final avg 70.32%, new 317 reused 1947, alive 20
+2026-12-14 12:15:56 | Saved checkpoint.pt and results.json after task 6
+2026-12-14 12:15:56 | Task 7/10 | train 5000 test 1000 | cosine [0.8069, 0.9769, 0.9376, 0.9799, 0.9526, 0.9517] | new channels/layer 6..17
+2026-12-14 12:16:07 | Task 7 epoch 1/40 CE 1.5473 margin 0.0083 train 50.64% 433.0 img/s | 11.55s lr 0.000999 peak 5.49 GiB scale 16384
+2026-12-14 12:16:18 | Task 7 epoch 2/40 CE 1.1260 margin 0.0070 train 61.12% 447.8 img/s | 11.17s lr 0.000994 peak 5.49 GiB scale 8192
+2026-12-14 12:16:30 | Task 7 epoch 3/40 CE 1.0104 margin 0.0061 train 64.42% 441.0 img/s | 11.34s lr 0.000986 peak 5.49 GiB scale 8192
+2026-12-14 12:16:41 | Task 7 epoch 4/40 CE 0.9294 margin 0.0051 train 67.26% 437.1 img/s | 11.44s lr 0.000976 peak 5.49 GiB scale 8192
+2026-12-14 12:16:53 | Task 7 epoch 5/40 CE 0.8894 margin 0.0045 train 68.54% 440.7 img/s | 11.34s lr 0.000963 peak 5.49 GiB scale 8192
+2026-12-14 12:17:04 | Task 7 epoch 6/40 CE 0.8575 margin 0.0063 train 70.10% 442.5 img/s | 11.30s lr 0.000946 peak 5.49 GiB scale 8192
+2026-12-14 12:17:15 | Task 7 epoch 7/40 CE 0.8129 margin 0.0017 train 71.66% 450.1 img/s | 11.11s lr 0.000927 peak 5.49 GiB scale 4096
+2026-12-14 12:17:26 | Task 7 epoch 8/40 CE 0.8291 margin 0.0028 train 70.76% 439.8 img/s | 11.37s lr 0.000906 peak 5.49 GiB scale 4096
+2026-12-14 12:17:38 | Task 7 epoch 9/40 CE 0.7728 margin 0.0010 train 72.98% 434.2 img/s | 11.52s lr 0.000882 peak 5.49 GiB scale 4096
+2026-12-14 12:17:49 | Task 7 epoch 10/40 CE 0.7413 margin 0.0039 train 73.72% 438.3 img/s | 11.41s lr 0.000855 peak 5.49 GiB scale 4096
+2026-12-14 12:18:00 | Task 7 epoch 11/40 CE 0.7602 margin 0.0011 train 72.96% 446.0 img/s | 11.21s lr 0.000827 peak 5.49 GiB scale 4096
+2026-12-14 12:18:12 | Task 7 epoch 12/40 CE 0.7100 margin 0.0009 train 74.94% 446.2 img/s | 11.21s lr 0.000796 peak 5.49 GiB scale 4096
+2026-12-14 12:18:23 | Task 7 epoch 13/40 CE 0.6867 margin 0.0024 train 75.62% 446.0 img/s | 11.21s lr 0.000764 peak 5.49 GiB scale 4096
+2026-12-14 12:18:34 | Task 7 epoch 14/40 CE 0.6702 margin 0.0008 train 75.98% 446.3 img/s | 11.20s lr 0.00073 peak 5.49 GiB scale 4096
+2026-12-14 12:18:46 | Task 7 epoch 15/40 CE 0.6392 margin 0.0004 train 77.82% 431.8 img/s | 11.58s lr 0.000695 peak 5.49 GiB scale 4096
+2026-12-14 12:18:57 | Task 7 epoch 16/40 CE 0.6403 margin 0.0004 train 77.48% 449.8 img/s | 11.12s lr 0.000658 peak 5.49 GiB scale 4096
+2026-12-14 12:19:08 | Task 7 epoch 17/40 CE 0.6384 margin 0.0004 train 77.48% 448.5 img/s | 11.15s lr 0.000621 peak 5.49 GiB scale 4096
+2026-12-14 12:19:19 | Task 7 epoch 18/40 CE 0.6001 margin 0.0006 train 78.58% 444.2 img/s | 11.26s lr 0.000583 peak 5.49 GiB scale 4096
+2026-12-14 12:19:30 | Task 7 epoch 19/40 CE 0.5947 margin 0.0005 train 78.52% 451.8 img/s | 11.07s lr 0.000544 peak 5.49 GiB scale 4096
+2026-12-14 12:19:41 | Task 7 epoch 20/40 CE 0.5729 margin 0.0001 train 79.78% 448.0 img/s | 11.16s lr 0.000505 peak 5.49 GiB scale 4096
+2026-12-14 12:19:53 | Task 7 epoch 21/40 CE 0.5579 margin 0.0001 train 80.08% 446.4 img/s | 11.20s lr 0.000467 peak 5.49 GiB scale 4096
+2026-12-14 12:20:04 | Task 7 epoch 22/40 CE 0.5690 margin 0.0000 train 79.82% 446.6 img/s | 11.20s lr 0.000428 peak 5.49 GiB scale 4096
+2026-12-14 12:20:15 | Task 7 epoch 23/40 CE 0.5877 margin 0.0000 train 79.36% 449.4 img/s | 11.13s lr 0.00039 peak 5.49 GiB scale 4096
+2026-12-14 12:20:26 | Task 7 epoch 24/40 CE 0.5325 margin 0.0000 train 81.24% 442.7 img/s | 11.29s lr 0.000353 peak 5.49 GiB scale 4096
+2026-12-14 12:20:38 | Task 7 epoch 25/40 CE 0.5465 margin 0.0003 train 80.52% 438.3 img/s | 11.41s lr 0.000316 peak 5.49 GiB scale 4096
+2026-12-14 12:20:49 | Task 7 epoch 26/40 CE 0.5490 margin 0.0001 train 80.72% 433.1 img/s | 11.55s lr 0.000281 peak 5.49 GiB scale 4096
+2026-12-14 12:21:00 | Task 7 epoch 27/40 CE 0.5259 margin 0.0000 train 81.56% 443.3 img/s | 11.28s lr 0.000247 peak 5.49 GiB scale 4096
+2026-12-14 12:21:12 | Task 7 epoch 28/40 CE 0.5032 margin 0.0000 train 82.34% 441.8 img/s | 11.32s lr 0.000214 peak 5.49 GiB scale 4096
+2026-12-14 12:21:23 | Task 7 epoch 29/40 CE 0.5029 margin 0.0000 train 82.48% 436.5 img/s | 11.46s lr 0.000184 peak 5.49 GiB scale 4096
+2026-12-14 12:21:35 | Task 7 epoch 30/40 CE 0.4954 margin 0.0000 train 82.08% 438.9 img/s | 11.39s lr 0.000155 peak 5.49 GiB scale 4096
+2026-12-14 12:21:46 | Task 7 epoch 31/40 CE 0.4851 margin 0.0000 train 82.24% 439.8 img/s | 11.37s lr 0.000129 peak 5.49 GiB scale 4096
+2026-12-14 12:21:57 | Task 7 epoch 32/40 CE 0.4809 margin 0.0000 train 83.18% 441.8 img/s | 11.32s lr 0.000105 peak 5.49 GiB scale 4096
+2026-12-14 12:22:09 | Task 7 epoch 33/40 CE 0.4860 margin 0.0000 train 82.54% 442.6 img/s | 11.30s lr 8.32e-05 peak 5.49 GiB scale 8192
+2026-12-14 12:22:20 | Task 7 epoch 34/40 CE 0.4597 margin 0.0000 train 83.84% 440.3 img/s | 11.36s lr 6.42e-05 peak 5.49 GiB scale 8192
+2026-12-14 12:22:31 | Task 7 epoch 35/40 CE 0.4622 margin 0.0000 train 83.40% 441.9 img/s | 11.31s lr 4.79e-05 peak 5.49 GiB scale 8192
+2026-12-14 12:22:43 | Task 7 epoch 36/40 CE 0.4654 margin 0.0000 train 83.74% 443.8 img/s | 11.27s lr 3.44e-05 peak 5.49 GiB scale 4096
+2026-12-14 12:22:54 | Task 7 epoch 37/40 CE 0.4695 margin 0.0000 train 83.54% 438.6 img/s | 11.40s lr 2.38e-05 peak 5.49 GiB scale 4096
+2026-12-14 12:23:06 | Task 7 epoch 38/40 CE 0.4520 margin 0.0000 train 84.40% 428.2 img/s | 11.68s lr 1.62e-05 peak 5.49 GiB scale 4096
+2026-12-14 12:23:17 | Task 7 epoch 39/40 CE 0.4630 margin 0.0000 train 83.96% 425.8 img/s | 11.74s lr 1.16e-05 peak 5.49 GiB scale 4096
+2026-12-14 12:23:29 | Task 7 epoch 40/40 CE 0.4409 margin 0.0000 train 84.28% 446.1 img/s | 11.21s lr 1e-05 peak 5.49 GiB scale 4096
+2026-12-14 12:23:29 | After 7 test 1: 75.30% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:23:29 | After 7 test 2: 62.60% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:23:30 | After 7 test 3: 71.70% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:23:30 | After 7 test 4: 66.10% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:23:30 | After 7 test 5: 72.20% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:23:31 | After 7 test 6: 75.10% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:23:31 | After 7 test 7: 72.00% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:23:31 | Elapsed 455.3s | frozen 49.91% | BWT 0.00 forgetting 0.00 pp
+2026-12-14 12:23:31 | Task 7 final avg 70.71%, new 438 reused 2134, alive 22
+2026-12-14 12:23:31 | Saved checkpoint.pt and results.json after task 7
+2026-12-14 12:23:31 | Task 8/10 | train 5000 test 1000 | cosine [0.7629, 0.9773, 0.9568, 0.9621, 0.9751, 0.936, 0.9714] | new channels/layer 6..22
+2026-12-14 12:23:43 | Task 8 epoch 1/40 CE 1.5513 margin 0.0075 train 50.46% 436.6 img/s | 11.45s lr 0.000999 peak 5.49 GiB scale 32768
+2026-12-14 12:23:54 | Task 8 epoch 2/40 CE 1.1664 margin 0.0045 train 59.84% 440.2 img/s | 11.36s lr 0.000994 peak 5.49 GiB scale 16384
+2026-12-14 12:24:05 | Task 8 epoch 3/40 CE 1.0723 margin 0.0027 train 63.18% 442.9 img/s | 11.29s lr 0.000986 peak 5.49 GiB scale 16384
+2026-12-14 12:24:17 | Task 8 epoch 4/40 CE 0.9845 margin 0.0022 train 66.50% 418.5 img/s | 11.95s lr 0.000976 peak 5.49 GiB scale 16384
+2026-12-14 12:24:29 | Task 8 epoch 5/40 CE 0.9633 margin 0.0019 train 67.14% 427.2 img/s | 11.70s lr 0.000963 peak 5.49 GiB scale 16384
+2026-12-14 12:24:40 | Task 8 epoch 6/40 CE 0.9197 margin 0.0018 train 68.88% 448.8 img/s | 11.14s lr 0.000946 peak 5.49 GiB scale 8192
+2026-12-14 12:24:52 | Task 8 epoch 7/40 CE 0.9036 margin 0.0025 train 69.28% 432.2 img/s | 11.57s lr 0.000927 peak 5.49 GiB scale 8192
+2026-12-14 12:25:03 | Task 8 epoch 8/40 CE 0.8502 margin 0.0026 train 70.80% 442.5 img/s | 11.30s lr 0.000906 peak 5.49 GiB scale 8192
+2026-12-14 12:25:14 | Task 8 epoch 9/40 CE 0.8401 margin 0.0025 train 71.30% 447.8 img/s | 11.17s lr 0.000882 peak 5.49 GiB scale 8192
+2026-12-14 12:25:26 | Task 8 epoch 10/40 CE 0.8005 margin 0.0020 train 72.68% 435.8 img/s | 11.47s lr 0.000855 peak 5.49 GiB scale 8192
+2026-12-14 12:25:37 | Task 8 epoch 11/40 CE 0.7804 margin 0.0016 train 73.12% 435.1 img/s | 11.49s lr 0.000827 peak 5.49 GiB scale 8192
+2026-12-14 12:25:49 | Task 8 epoch 12/40 CE 0.7840 margin 0.0013 train 72.62% 438.6 img/s | 11.40s lr 0.000796 peak 5.49 GiB scale 8192
+2026-12-14 12:26:00 | Task 8 epoch 13/40 CE 0.7313 margin 0.0015 train 75.22% 441.4 img/s | 11.33s lr 0.000764 peak 5.49 GiB scale 8192
+2026-12-14 12:26:11 | Task 8 epoch 14/40 CE 0.7295 margin 0.0018 train 75.04% 433.3 img/s | 11.54s lr 0.00073 peak 5.49 GiB scale 8192
+2026-12-14 12:26:23 | Task 8 epoch 15/40 CE 0.7096 margin 0.0024 train 75.30% 430.3 img/s | 11.62s lr 0.000695 peak 5.49 GiB scale 8192
+2026-12-14 12:26:35 | Task 8 epoch 16/40 CE 0.7026 margin 0.0025 train 76.08% 422.0 img/s | 11.85s lr 0.000658 peak 5.49 GiB scale 8192
+2026-12-14 12:26:47 | Task 8 epoch 17/40 CE 0.6737 margin 0.0023 train 76.78% 421.4 img/s | 11.87s lr 0.000621 peak 5.49 GiB scale 8192
+2026-12-14 12:26:59 | Task 8 epoch 18/40 CE 0.6706 margin 0.0024 train 76.48% 393.0 img/s | 12.72s lr 0.000583 peak 5.49 GiB scale 8192
+2026-12-14 12:27:13 | Task 8 epoch 19/40 CE 0.6932 margin 0.0025 train 75.90% 382.6 img/s | 13.07s lr 0.000544 peak 5.49 GiB scale 8192
+2026-12-14 12:27:25 | Task 8 epoch 20/40 CE 0.6786 margin 0.0023 train 76.98% 395.3 img/s | 12.65s lr 0.000505 peak 5.49 GiB scale 8192
+2026-12-14 12:27:39 | Task 8 epoch 21/40 CE 0.6855 margin 0.0033 train 75.62% 363.1 img/s | 13.77s lr 0.000467 peak 5.49 GiB scale 8192
+2026-12-14 12:27:52 | Task 8 epoch 22/40 CE 0.6847 margin 0.0034 train 76.42% 387.5 img/s | 12.90s lr 0.000428 peak 5.49 GiB scale 8192
+2026-12-14 12:28:05 | Task 8 epoch 23/40 CE 0.6639 margin 0.0031 train 76.96% 383.0 img/s | 13.06s lr 0.00039 peak 5.49 GiB scale 8192
+2026-12-14 12:28:18 | Task 8 epoch 24/40 CE 0.6339 margin 0.0030 train 78.26% 380.5 img/s | 13.14s lr 0.000353 peak 5.49 GiB scale 8192
+2026-12-14 12:28:31 | Task 8 epoch 25/40 CE 0.6159 margin 0.0027 train 78.80% 377.6 img/s | 13.24s lr 0.000316 peak 5.49 GiB scale 8192
+2026-12-14 12:28:44 | Task 8 epoch 26/40 CE 0.6065 margin 0.0022 train 78.96% 393.5 img/s | 12.71s lr 0.000281 peak 5.49 GiB scale 8192
+2026-12-14 12:28:57 | Task 8 epoch 27/40 CE 0.5753 margin 0.0022 train 80.26% 377.6 img/s | 13.24s lr 0.000247 peak 5.49 GiB scale 8192
+2026-12-14 12:29:10 | Task 8 epoch 28/40 CE 0.5634 margin 0.0020 train 80.14% 386.6 img/s | 12.93s lr 0.000214 peak 5.49 GiB scale 8192
+2026-12-14 12:29:23 | Task 8 epoch 29/40 CE 0.5520 margin 0.0019 train 81.64% 378.1 img/s | 13.22s lr 0.000184 peak 5.49 GiB scale 8192
+2026-12-14 12:29:37 | Task 8 epoch 30/40 CE 0.5730 margin 0.0020 train 79.68% 374.2 img/s | 13.36s lr 0.000155 peak 5.49 GiB scale 8192
+2026-12-14 12:29:50 | Task 8 epoch 31/40 CE 0.5436 margin 0.0022 train 81.06% 379.1 img/s | 13.19s lr 0.000129 peak 5.49 GiB scale 8192
+2026-12-14 12:30:03 | Task 8 epoch 32/40 CE 0.5513 margin 0.0020 train 81.00% 385.9 img/s | 12.96s lr 0.000105 peak 5.49 GiB scale 8192
+2026-12-14 12:30:16 | Task 8 epoch 33/40 CE 0.5202 margin 0.0021 train 82.68% 376.8 img/s | 13.27s lr 8.32e-05 peak 5.49 GiB scale 8192
+2026-12-14 12:30:29 | Task 8 epoch 34/40 CE 0.5167 margin 0.0021 train 82.60% 378.9 img/s | 13.20s lr 6.42e-05 peak 5.49 GiB scale 8192
+2026-12-14 12:30:43 | Task 8 epoch 35/40 CE 0.5161 margin 0.0021 train 82.48% 370.5 img/s | 13.49s lr 4.79e-05 peak 5.49 GiB scale 8192
+2026-12-14 12:30:56 | Task 8 epoch 36/40 CE 0.5292 margin 0.0021 train 81.94% 382.3 img/s | 13.08s lr 3.44e-05 peak 5.49 GiB scale 8192
+2026-12-14 12:31:09 | Task 8 epoch 37/40 CE 0.5158 margin 0.0021 train 82.26% 379.3 img/s | 13.18s lr 2.38e-05 peak 5.49 GiB scale 8192
+2026-12-14 12:31:23 | Task 8 epoch 38/40 CE 0.5340 margin 0.0021 train 81.98% 374.5 img/s | 13.35s lr 1.62e-05 peak 5.49 GiB scale 8192
+2026-12-14 12:31:36 | Task 8 epoch 39/40 CE 0.5299 margin 0.0021 train 81.48% 379.1 img/s | 13.19s lr 1.16e-05 peak 5.49 GiB scale 8192
+2026-12-14 12:31:49 | Task 8 epoch 40/40 CE 0.5303 margin 0.0021 train 82.12% 374.7 img/s | 13.34s lr 1e-05 peak 5.49 GiB scale 8192
+2026-12-14 12:31:50 | After 8 test 1: 75.30% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:31:50 | After 8 test 2: 62.60% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:31:50 | After 8 test 3: 71.70% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:31:51 | After 8 test 4: 66.10% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:31:51 | After 8 test 5: 72.20% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:31:51 | After 8 test 6: 75.10% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:31:52 | After 8 test 7: 71.10% | Jaccard channels 0.9984 edges 0.8500
+2026-12-14 12:31:52 | After 8 test 8: 69.80% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:31:52 | Elapsed 500.8s | frozen 55.89% | BWT -0.13 forgetting 0.13 pp
+2026-12-14 12:31:52 | Task 8 final avg 70.49%, new 482 reused 2432, alive 22
+2026-12-14 12:31:52 | Saved checkpoint.pt and results.json after task 8
+2026-12-14 12:31:52 | Task 9/10 | train 5000 test 1000 | cosine [0.899, 0.9693, 0.9586, 0.9423, 0.9664, 0.958, 0.9113, 0.9354] | new channels/layer 8..34
+2026-12-14 12:32:06 | Task 9 epoch 1/40 CE 1.5003 margin 0.0067 train 54.16% 367.6 img/s | 13.60s lr 0.000999 peak 5.49 GiB scale 16384
+2026-12-14 12:32:19 | Task 9 epoch 2/40 CE 1.0872 margin 0.0060 train 64.08% 373.9 img/s | 13.37s lr 0.000994 peak 5.49 GiB scale 16384
+2026-12-14 12:32:33 | Task 9 epoch 3/40 CE 0.9973 margin 0.0067 train 65.78% 378.2 img/s | 13.22s lr 0.000986 peak 5.49 GiB scale 16384
+2026-12-14 12:32:46 | Task 9 epoch 4/40 CE 0.9324 margin 0.0069 train 68.86% 373.2 img/s | 13.40s lr 0.000976 peak 5.49 GiB scale 16384
+2026-12-14 12:32:59 | Task 9 epoch 5/40 CE 0.8953 margin 0.0061 train 69.86% 385.2 img/s | 12.98s lr 0.000963 peak 5.49 GiB scale 16384
+2026-12-14 12:33:13 | Task 9 epoch 6/40 CE 0.8837 margin 0.0060 train 69.76% 364.9 img/s | 13.70s lr 0.000946 peak 5.49 GiB scale 16384
+2026-12-14 12:33:26 | Task 9 epoch 7/40 CE 0.8452 margin 0.0058 train 70.80% 376.4 img/s | 13.28s lr 0.000927 peak 5.49 GiB scale 16384
+2026-12-14 12:33:39 | Task 9 epoch 8/40 CE 0.8082 margin 0.0049 train 72.60% 378.3 img/s | 13.22s lr 0.000906 peak 5.49 GiB scale 8192
+2026-12-14 12:33:52 | Task 9 epoch 9/40 CE 0.7594 margin 0.0036 train 74.06% 389.0 img/s | 12.85s lr 0.000882 peak 5.49 GiB scale 8192
+2026-12-14 12:34:05 | Task 9 epoch 10/40 CE 0.7662 margin 0.0030 train 74.62% 382.5 img/s | 13.07s lr 0.000855 peak 5.49 GiB scale 8192
+2026-12-14 12:34:18 | Task 9 epoch 11/40 CE 0.7388 margin 0.0040 train 74.74% 385.7 img/s | 12.96s lr 0.000827 peak 5.49 GiB scale 8192
+2026-12-14 12:34:30 | Task 9 epoch 12/40 CE 0.7068 margin 0.0035 train 75.64% 412.0 img/s | 12.13s lr 0.000796 peak 5.49 GiB scale 8192
+2026-12-14 12:34:42 | Task 9 epoch 13/40 CE 0.6821 margin 0.0035 train 76.60% 425.9 img/s | 11.74s lr 0.000764 peak 5.49 GiB scale 8192
+2026-12-14 12:34:54 | Task 9 epoch 14/40 CE 0.6605 margin 0.0023 train 77.50% 425.9 img/s | 11.74s lr 0.00073 peak 5.49 GiB scale 8192
+2026-12-14 12:35:05 | Task 9 epoch 15/40 CE 0.6492 margin 0.0023 train 77.16% 436.7 img/s | 11.45s lr 0.000695 peak 5.49 GiB scale 8192
+2026-12-14 12:35:16 | Task 9 epoch 16/40 CE 0.6314 margin 0.0020 train 79.06% 438.6 img/s | 11.40s lr 0.000658 peak 5.49 GiB scale 8192
+2026-12-14 12:35:28 | Task 9 epoch 17/40 CE 0.6074 margin 0.0016 train 79.42% 440.9 img/s | 11.34s lr 0.000621 peak 5.49 GiB scale 8192
+2026-12-14 12:35:39 | Task 9 epoch 18/40 CE 0.5815 margin 0.0018 train 80.14% 440.1 img/s | 11.36s lr 0.000583 peak 5.49 GiB scale 8192
+2026-12-14 12:35:50 | Task 9 epoch 19/40 CE 0.5821 margin 0.0019 train 80.40% 445.5 img/s | 11.22s lr 0.000544 peak 5.49 GiB scale 8192
+2026-12-14 12:36:02 | Task 9 epoch 20/40 CE 0.5639 margin 0.0017 train 80.88% 450.7 img/s | 11.09s lr 0.000505 peak 5.49 GiB scale 8192
+2026-12-14 12:36:13 | Task 9 epoch 21/40 CE 0.5657 margin 0.0015 train 80.80% 448.4 img/s | 11.15s lr 0.000467 peak 5.49 GiB scale 8192
+2026-12-14 12:36:24 | Task 9 epoch 22/40 CE 0.5601 margin 0.0012 train 81.32% 440.8 img/s | 11.34s lr 0.000428 peak 5.49 GiB scale 8192
+2026-12-14 12:36:35 | Task 9 epoch 23/40 CE 0.5548 margin 0.0012 train 81.18% 441.5 img/s | 11.33s lr 0.00039 peak 5.49 GiB scale 8192
+2026-12-14 12:36:47 | Task 9 epoch 24/40 CE 0.5446 margin 0.0013 train 81.30% 430.2 img/s | 11.62s lr 0.000353 peak 5.49 GiB scale 8192
+2026-12-14 12:36:58 | Task 9 epoch 25/40 CE 0.5038 margin 0.0011 train 83.12% 449.1 img/s | 11.13s lr 0.000316 peak 5.49 GiB scale 8192
+2026-12-14 12:37:09 | Task 9 epoch 26/40 CE 0.5191 margin 0.0012 train 82.16% 450.5 img/s | 11.10s lr 0.000281 peak 5.49 GiB scale 8192
+2026-12-14 12:37:20 | Task 9 epoch 27/40 CE 0.5204 margin 0.0012 train 82.08% 447.1 img/s | 11.18s lr 0.000247 peak 5.49 GiB scale 8192
+2026-12-14 12:37:32 | Task 9 epoch 28/40 CE 0.4933 margin 0.0012 train 83.00% 447.8 img/s | 11.17s lr 0.000214 peak 5.49 GiB scale 8192
+2026-12-14 12:37:43 | Task 9 epoch 29/40 CE 0.4686 margin 0.0011 train 83.94% 447.6 img/s | 11.17s lr 0.000184 peak 5.49 GiB scale 8192
+2026-12-14 12:37:54 | Task 9 epoch 30/40 CE 0.4599 margin 0.0011 train 84.46% 441.6 img/s | 11.32s lr 0.000155 peak 5.49 GiB scale 8192
+2026-12-14 12:38:06 | Task 9 epoch 31/40 CE 0.4534 margin 0.0011 train 84.54% 430.1 img/s | 11.63s lr 0.000129 peak 5.49 GiB scale 8192
+2026-12-14 12:38:17 | Task 9 epoch 32/40 CE 0.4597 margin 0.0013 train 84.10% 431.4 img/s | 11.59s lr 0.000105 peak 5.49 GiB scale 8192
+2026-12-14 12:38:29 | Task 9 epoch 33/40 CE 0.4665 margin 0.0013 train 84.58% 442.1 img/s | 11.31s lr 8.32e-05 peak 5.49 GiB scale 8192
+2026-12-14 12:38:40 | Task 9 epoch 34/40 CE 0.4341 margin 0.0011 train 84.96% 450.3 img/s | 11.10s lr 6.42e-05 peak 5.49 GiB scale 16384
+2026-12-14 12:38:51 | Task 9 epoch 35/40 CE 0.4412 margin 0.0011 train 84.74% 444.6 img/s | 11.25s lr 4.79e-05 peak 5.49 GiB scale 16384
+2026-12-14 12:39:02 | Task 9 epoch 36/40 CE 0.4384 margin 0.0011 train 85.48% 446.2 img/s | 11.20s lr 3.44e-05 peak 5.49 GiB scale 16384
+2026-12-14 12:39:13 | Task 9 epoch 37/40 CE 0.4163 margin 0.0011 train 85.90% 449.6 img/s | 11.12s lr 2.38e-05 peak 5.49 GiB scale 16384
+2026-12-14 12:39:25 | Task 9 epoch 38/40 CE 0.4406 margin 0.0011 train 85.26% 442.0 img/s | 11.31s lr 1.62e-05 peak 5.49 GiB scale 8192
+2026-12-14 12:39:36 | Task 9 epoch 39/40 CE 0.4314 margin 0.0011 train 84.88% 448.0 img/s | 11.16s lr 1.16e-05 peak 5.49 GiB scale 8192
+2026-12-14 12:39:47 | Task 9 epoch 40/40 CE 0.4420 margin 0.0011 train 84.76% 444.8 img/s | 11.24s lr 1e-05 peak 5.49 GiB scale 8192
+2026-12-14 12:39:47 | After 9 test 1: 75.30% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:39:48 | After 9 test 2: 62.60% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:39:48 | After 9 test 3: 71.70% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:39:48 | After 9 test 4: 66.10% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:39:49 | After 9 test 5: 72.20% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:39:49 | After 9 test 6: 75.10% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:39:49 | After 9 test 7: 71.60% | Jaccard channels 1.0000 edges 0.8974
+2026-12-14 12:39:50 | After 9 test 8: 68.70% | Jaccard channels 0.8454 edges 0.7021
+2026-12-14 12:39:50 | After 9 test 9: 73.70% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:39:50 | Elapsed 477.8s | frozen 63.65% | BWT -0.19 forgetting 0.19 pp
+2026-12-14 12:39:50 | Task 9 final avg 70.78%, new 626 reused 2510, alive 23
+2026-12-14 12:39:50 | Saved checkpoint.pt and results.json after task 9
+2026-12-14 12:39:50 | Task 10/10 | train 5000 test 1000 | cosine [0.8704, 0.9683, 0.9693, 0.9729, 0.9606, 0.9682, 0.9774, 0.9281, 0.9728] | new channels/layer 23..64
+2026-12-14 12:40:02 | Task 10 epoch 1/40 CE 1.4613 margin 0.0044 train 53.14% 430.9 img/s | 11.60s lr 0.000999 peak 5.49 GiB scale 16384
+2026-12-14 12:40:13 | Task 10 epoch 2/40 CE 1.1006 margin 0.0045 train 64.36% 450.3 img/s | 11.10s lr 0.000994 peak 5.49 GiB scale 16384
+2026-12-14 12:40:25 | Task 10 epoch 3/40 CE 0.9603 margin 0.0043 train 68.04% 439.9 img/s | 11.37s lr 0.000986 peak 5.49 GiB scale 16384
+2026-12-14 12:40:36 | Task 10 epoch 4/40 CE 0.8984 margin 0.0047 train 70.90% 426.3 img/s | 11.73s lr 0.000976 peak 5.49 GiB scale 16384
+2026-12-14 12:40:48 | Task 10 epoch 5/40 CE 0.8119 margin 0.0044 train 73.44% 443.5 img/s | 11.27s lr 0.000963 peak 5.49 GiB scale 8192
+2026-12-14 12:40:59 | Task 10 epoch 6/40 CE 0.7622 margin 0.0036 train 75.28% 446.7 img/s | 11.19s lr 0.000946 peak 5.49 GiB scale 8192
+2026-12-14 12:41:10 | Task 10 epoch 7/40 CE 0.6839 margin 0.0027 train 78.00% 431.5 img/s | 11.59s lr 0.000927 peak 5.49 GiB scale 8192
+2026-12-14 12:41:22 | Task 10 epoch 8/40 CE 0.6425 margin 0.0022 train 78.70% 435.4 img/s | 11.48s lr 0.000906 peak 5.49 GiB scale 8192
+2026-12-14 12:41:33 | Task 10 epoch 9/40 CE 0.6138 margin 0.0021 train 79.30% 439.9 img/s | 11.37s lr 0.000882 peak 5.49 GiB scale 8192
+2026-12-14 12:41:45 | Task 10 epoch 10/40 CE 0.5776 margin 0.0027 train 80.46% 436.0 img/s | 11.47s lr 0.000855 peak 5.49 GiB scale 4096
+2026-12-14 12:41:56 | Task 10 epoch 11/40 CE 0.5469 margin 0.0039 train 81.34% 427.0 img/s | 11.71s lr 0.000827 peak 5.49 GiB scale 4096
+2026-12-14 12:42:08 | Task 10 epoch 12/40 CE 0.5417 margin 0.0034 train 81.78% 431.3 img/s | 11.59s lr 0.000796 peak 5.49 GiB scale 4096
+2026-12-14 12:42:20 | Task 10 epoch 13/40 CE 0.5077 margin 0.0035 train 83.14% 431.2 img/s | 11.60s lr 0.000764 peak 5.49 GiB scale 4096
+2026-12-14 12:42:31 | Task 10 epoch 14/40 CE 0.4820 margin 0.0020 train 84.24% 440.1 img/s | 11.36s lr 0.00073 peak 5.49 GiB scale 4096
+2026-12-14 12:42:42 | Task 10 epoch 15/40 CE 0.4514 margin 0.0011 train 85.12% 445.1 img/s | 11.23s lr 0.000695 peak 5.49 GiB scale 4096
+2026-12-14 12:42:54 | Task 10 epoch 16/40 CE 0.4340 margin 0.0011 train 85.10% 427.8 img/s | 11.69s lr 0.000658 peak 5.49 GiB scale 4096
+2026-12-14 12:43:05 | Task 10 epoch 17/40 CE 0.4062 margin 0.0008 train 86.22% 435.4 img/s | 11.48s lr 0.000621 peak 5.49 GiB scale 4096
+2026-12-14 12:43:17 | Task 10 epoch 18/40 CE 0.3781 margin 0.0008 train 87.22% 439.0 img/s | 11.39s lr 0.000583 peak 5.49 GiB scale 4096
+2026-12-14 12:43:28 | Task 10 epoch 19/40 CE 0.3677 margin 0.0008 train 87.52% 444.4 img/s | 11.25s lr 0.000544 peak 5.49 GiB scale 2048
+2026-12-14 12:43:39 | Task 10 epoch 20/40 CE 0.3494 margin 0.0008 train 87.94% 438.1 img/s | 11.41s lr 0.000505 peak 5.49 GiB scale 2048
+2026-12-14 12:43:51 | Task 10 epoch 21/40 CE 0.3247 margin 0.0008 train 88.98% 423.8 img/s | 11.80s lr 0.000467 peak 5.49 GiB scale 2048
+2026-12-14 12:44:02 | Task 10 epoch 22/40 CE 0.3109 margin 0.0010 train 89.12% 444.9 img/s | 11.24s lr 0.000428 peak 5.49 GiB scale 2048
+2026-12-14 12:44:14 | Task 10 epoch 23/40 CE 0.3463 margin 0.0009 train 88.36% 442.5 img/s | 11.30s lr 0.00039 peak 5.49 GiB scale 2048
+2026-12-14 12:44:25 | Task 10 epoch 24/40 CE 0.3618 margin 0.0012 train 87.42% 443.4 img/s | 11.28s lr 0.000353 peak 5.49 GiB scale 2048
+2026-12-14 12:44:36 | Task 10 epoch 25/40 CE 0.3110 margin 0.0014 train 89.48% 446.4 img/s | 11.20s lr 0.000316 peak 5.49 GiB scale 2048
+2026-12-14 12:44:47 | Task 10 epoch 26/40 CE 0.2801 margin 0.0014 train 90.72% 445.6 img/s | 11.22s lr 0.000281 peak 5.49 GiB scale 2048
+2026-12-14 12:44:59 | Task 10 epoch 27/40 CE 0.2726 margin 0.0011 train 91.16% 443.6 img/s | 11.27s lr 0.000247 peak 5.49 GiB scale 2048
+2026-12-14 12:45:10 | Task 10 epoch 28/40 CE 0.2542 margin 0.0010 train 91.20% 445.5 img/s | 11.22s lr 0.000214 peak 5.49 GiB scale 2048
+2026-12-14 12:45:21 | Task 10 epoch 29/40 CE 0.2470 margin 0.0009 train 91.82% 444.8 img/s | 11.24s lr 0.000184 peak 5.49 GiB scale 2048
+2026-12-14 12:45:33 | Task 10 epoch 30/40 CE 0.2195 margin 0.0008 train 92.72% 430.0 img/s | 11.63s lr 0.000155 peak 5.49 GiB scale 2048
+2026-12-14 12:45:45 | Task 10 epoch 31/40 CE 0.2181 margin 0.0008 train 92.50% 425.1 img/s | 11.76s lr 0.000129 peak 5.49 GiB scale 2048
+2026-12-14 12:45:56 | Task 10 epoch 32/40 CE 0.2235 margin 0.0008 train 92.74% 444.0 img/s | 11.26s lr 0.000105 peak 5.49 GiB scale 2048
+2026-12-14 12:46:07 | Task 10 epoch 33/40 CE 0.2194 margin 0.0008 train 92.46% 438.3 img/s | 11.41s lr 8.32e-05 peak 5.49 GiB scale 2048
+2026-12-14 12:46:18 | Task 10 epoch 34/40 CE 0.1972 margin 0.0008 train 93.24% 445.2 img/s | 11.23s lr 6.42e-05 peak 5.49 GiB scale 2048
+2026-12-14 12:46:30 | Task 10 epoch 35/40 CE 0.1929 margin 0.0007 train 93.58% 439.3 img/s | 11.38s lr 4.79e-05 peak 5.49 GiB scale 2048
+2026-12-14 12:46:41 | Task 10 epoch 36/40 CE 0.1821 margin 0.0007 train 94.06% 442.0 img/s | 11.31s lr 3.44e-05 peak 5.49 GiB scale 2048
+2026-12-14 12:46:52 | Task 10 epoch 37/40 CE 0.1907 margin 0.0007 train 94.04% 445.1 img/s | 11.23s lr 2.38e-05 peak 5.49 GiB scale 2048
+2026-12-14 12:47:04 | Task 10 epoch 38/40 CE 0.1970 margin 0.0007 train 93.48% 445.6 img/s | 11.22s lr 1.62e-05 peak 5.49 GiB scale 2048
+2026-12-14 12:47:15 | Task 10 epoch 39/40 CE 0.1876 margin 0.0007 train 93.92% 423.3 img/s | 11.81s lr 1.16e-05 peak 5.49 GiB scale 2048
+2026-12-14 12:47:26 | Task 10 epoch 40/40 CE 0.1743 margin 0.0007 train 94.38% 453.0 img/s | 11.04s lr 1e-05 peak 5.49 GiB scale 2048
+2026-12-14 12:47:27 | After 10 test 1: 75.30% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:47:27 | After 10 test 2: 62.60% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:47:28 | After 10 test 3: 71.70% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:47:28 | After 10 test 4: 66.10% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:47:29 | After 10 test 5: 72.20% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:47:29 | After 10 test 6: 75.10% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:47:29 | After 10 test 7: 72.00% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:47:30 | After 10 test 8: 69.80% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:47:30 | After 10 test 9: 73.50% | Jaccard channels 1.0000 edges 0.9048
+2026-12-14 12:47:31 | After 10 test 10: 80.40% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 12:47:31 | Energy task 1: Eq2 0.42813 event 0.06453 full-event 0.52431 mJ/image, nonbinary 0
+2026-12-14 12:47:32 | Energy task 2: Eq2 0.23629 event 0.04815 full-event 0.51920 mJ/image, nonbinary 0
+2026-12-14 12:47:32 | Energy task 3: Eq2 0.31588 event 0.05305 full-event 0.51609 mJ/image, nonbinary 0
+2026-12-14 12:47:33 | Energy task 4: Eq2 0.37513 event 0.05382 full-event 0.51377 mJ/image, nonbinary 0
+2026-12-14 12:47:34 | Energy task 5: Eq2 0.38262 event 0.05594 full-event 0.51803 mJ/image, nonbinary 0
+2026-12-14 12:47:34 | Energy task 6: Eq2 0.40543 event 0.05842 full-event 0.52204 mJ/image, nonbinary 0
+2026-12-14 12:47:35 | Energy task 7: Eq2 0.46565 event 0.05966 full-event 0.51117 mJ/image, nonbinary 0
+2026-12-14 12:47:35 | Energy task 8: Eq2 0.54711 event 0.06785 full-event 0.51610 mJ/image, nonbinary 0
+2026-12-14 12:47:36 | Energy task 9: Eq2 0.60078 event 0.07438 full-event 0.52554 mJ/image, nonbinary 0
+2026-12-14 12:47:36 | Energy task 10: Eq2 0.50311 event 0.06094 full-event 0.52284 mJ/image, nonbinary 0
+2026-12-14 12:47:36 | Elapsed 466.3s | frozen 81.30% | BWT -0.02 forgetting 0.02 pp
+2026-12-14 12:47:36 | Task 10 final avg 71.87%, new 1423 reused 1201, alive 19
+2026-12-14 12:47:37 | Saved checkpoint.pt and results.json after task 10
+2026-12-14 12:47:37 | Finished in 4599.5s this session | AAC 71.87%

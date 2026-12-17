@@ -1,0 +1,12 @@
+2026-12-14 10:13:49 | Configuration: {"T": 4, "adapt": 0.5, "alpha": 1.0, "amp": true, "batch_size": 64, "data_root": "data", "device": "cuda", "dim": 128, "epochs": 2, "eval_batch_size": 128, "fake_data": false, "graph_seed": 0, "hidden": 128, "initial": 0.5, "lif_backend": "auto", "lr": 0.001, "margin": 0.1, "no_progress": false, "nodes": 30, "out_dir": "runs/speed_s10_seed0", "p": 0.25, "prior": 0.3, "probe": 128, "resume": "", "rho": 0.5, "rho_edge": 0.5, "seed": 0, "sim_high": 1.0, "sim_low": 0.0, "smoke": false, "steps": 10, "tag": "speed", "tasks": 1, "test_limit": 0, "train_limit": 0, "wd": 0.0001, "workers": 4}
+2026-12-14 10:13:51 | Torch 2.5.1+cu124 | cuda (NVIDIA GeForce RTX 4090 D), LIF torch, AMP True, output runs/speed_s10_seed0
+2026-12-14 10:13:51 | Network 9174756 params, router 236289, 30 nodes, 104 gates, 10 classes/task
+2026-12-14 10:13:51 | Task 1/10 | train 5000 test 1000 | cosine [] | new channels/layer 64..64
+2026-12-14 10:14:04 | Task 1 epoch 1/2 CE 2.0722 margin 0.0000 train 24.50% 398.6 img/s | 12.55s lr 0.000515 peak 5.49 GiB scale 32768
+2026-12-14 10:14:15 | Task 1 epoch 2/2 CE 1.7518 margin 0.0000 train 39.88% 432.3 img/s | 11.56s lr 1.01e-05 peak 5.49 GiB scale 32768
+2026-12-14 10:14:17 | After 1 test 1: 43.50% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:14:18 | Energy task 1: Eq2 0.38871 event 0.06076 full-event 0.42488 mJ/image, nonbinary 0
+2026-12-14 10:14:18 | Elapsed 26.6s | frozen 26.19% | BWT 0.00 forgetting 0.00 pp
+2026-12-14 10:14:18 | Task 1 final avg 43.50%, new 2112 reused 0, alive 15
+2026-12-14 10:14:18 | Saved checkpoint.pt and results.json after task 1
+2026-12-14 10:14:18 | Finished in 26.7s this session | AAC 43.50%

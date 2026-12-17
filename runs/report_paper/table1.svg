@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="648pt" height="265.9392pt" viewBox="0 0 648 265.9392" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-15T23:42:08.780276</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.5.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 265.9392 
+L 648 265.9392 
+L 648 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 6.48 184.66535 
+L 6.48 206.663541 
+L 641.52 206.663541 
+L 641.52 184.66535 
+z
+" clip-path="url(#pfbdde5cc83)" style="fill: #e7f3f1"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 6.48 8.679819 
+L 641.52 8.679819 
+" clip-path="url(#pfbdde5cc83)" style="fill: none; stroke: #203040; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 6.48 30.67801 
+L 641.52 30.67801 
+" clip-path="url(#pfbdde5cc83)" style="fill: none; stroke: #203040; stroke-width: 0.75; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 6.48 184.66535 
+L 641.52 184.66535 
+" clip-path="url(#pfbdde5cc83)" style="fill: none; stroke: #203040; stroke-width: 0.75; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 6.48 206.663541 
+L 641.52 206.663541 
+" clip-path="url(#pfbdde5cc83)" style="fill: none; stroke: #203040; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #203040; font: 700 9.6px 'sans-serif'; text-anchor: start" x="12.8304" y="22.167415" transform="rotate(-0, 12.8304, 22.167415)">Method</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #203040; font: 700 9.6px 'sans-serif'; text-anchor: end" x="220.48848" y="22.162915" transform="rotate(-0, 220.48848, 22.162915)">5 steps (%)</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #203040; font: 700 9.6px 'sans-serif'; text-anchor: end" x="358.9272" y="22.162915" transform="rotate(-0, 358.9272, 22.162915)">10 steps (%)</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #203040; font: 700 9.6px 'sans-serif'; text-anchor: end" x="495.4608" y="22.162915" transform="rotate(-0, 495.4608, 22.162915)">20 steps (%)</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #203040; font: 700 9.6px 'sans-serif'; text-anchor: end" x="631.9944" y="22.167415" transform="rotate(-0, 631.9944, 22.167415)">Source</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: start" x="12.8304" y="44.158856" transform="rotate(-0, 12.8304, 44.158856)">EWC</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="220.48848" y="44.158856" transform="rotate(-0, 220.48848, 44.158856)">45.89 ± 0.96</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="358.9272" y="44.158856" transform="rotate(-0, 358.9272, 44.158856)">61.11 ± 1.43</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="495.4608" y="44.158856" transform="rotate(-0, 495.4608, 44.158856)">50.04 ± 4.26</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="631.9944" y="44.158856" transform="rotate(-0, 631.9944, 44.158856)">ADR-SNN Tab. 1</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: start" x="12.8304" y="66.157047" transform="rotate(-0, 12.8304, 66.157047)">SI</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="220.48848" y="66.157047" transform="rotate(-0, 220.48848, 66.157047)">66.92 ± 0.17</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="358.9272" y="66.157047" transform="rotate(-0, 358.9272, 66.157047)">64.81 ± 1.00</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="495.4608" y="66.157047" transform="rotate(-0, 495.4608, 66.157047)">61.10 ± 0.82</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="631.9944" y="66.157047" transform="rotate(-0, 631.9944, 66.157047)">ADR-SNN Tab. 1</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: start" x="12.8304" y="88.155239" transform="rotate(-0, 12.8304, 88.155239)">MAS</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="220.48848" y="88.155239" transform="rotate(-0, 220.48848, 88.155239)">61.88 ± 0.27</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="358.9272" y="88.155239" transform="rotate(-0, 358.9272, 88.155239)">64.77 ± 0.78</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="495.4608" y="88.155239" transform="rotate(-0, 495.4608, 88.155239)">60.40 ± 1.74</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="631.9944" y="88.155239" transform="rotate(-0, 631.9944, 88.155239)">ADR-SNN Tab. 1</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: start" x="12.8304" y="110.15343" transform="rotate(-0, 12.8304, 110.15343)">HNET</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="220.48848" y="110.15343" transform="rotate(-0, 220.48848, 110.15343)">48.69 ± 0.37</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="358.9272" y="110.15343" transform="rotate(-0, 358.9272, 110.15343)">63.57 ± 1.03</text>
+   </g>
+   <g id="text_24">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="495.4608" y="110.15343" transform="rotate(-0, 495.4608, 110.15343)">70.48 ± 0.25</text>
+   </g>
+   <g id="text_25">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="631.9944" y="110.15343" transform="rotate(-0, 631.9944, 110.15343)">ADR-SNN Tab. 1</text>
+   </g>
+   <g id="text_26">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: start" x="12.8304" y="132.151621" transform="rotate(-0, 12.8304, 132.151621)">LSTM NET</text>
+   </g>
+   <g id="text_27">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="220.48848" y="132.151621" transform="rotate(-0, 220.48848, 132.151621)">60.11 ± 0.88</text>
+   </g>
+   <g id="text_28">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="358.9272" y="132.151621" transform="rotate(-0, 358.9272, 132.151621)">66.61 ± 3.77</text>
+   </g>
+   <g id="text_29">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="495.4608" y="132.151621" transform="rotate(-0, 495.4608, 132.151621)">79.96 ± 0.26</text>
+   </g>
+   <g id="text_30">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="631.9944" y="132.151621" transform="rotate(-0, 631.9944, 132.151621)">ADR-SNN Tab. 1</text>
+   </g>
+   <g id="text_31">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: start" x="12.8304" y="154.149813" transform="rotate(-0, 12.8304, 154.149813)">DSD-SNN</text>
+   </g>
+   <g id="text_32">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="220.48848" y="154.149813" transform="rotate(-0, 220.48848, 154.149813)">64.44 ± 0.24</text>
+   </g>
+   <g id="text_33">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="358.9272" y="154.149813" transform="rotate(-0, 358.9272, 154.149813)">77.92 ± 0.29</text>
+   </g>
+   <g id="text_34">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="495.4608" y="154.149813" transform="rotate(-0, 495.4608, 154.149813)">81.17 ± 0.73</text>
+   </g>
+   <g id="text_35">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="631.9944" y="154.149813" transform="rotate(-0, 631.9944, 154.149813)">ADR-SNN Tab. 1</text>
+   </g>
+   <g id="text_36">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: start" x="12.8304" y="176.148004" transform="rotate(-0, 12.8304, 176.148004)">ADR-SNN</text>
+   </g>
+   <g id="text_37">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="220.48848" y="176.148004" transform="rotate(-0, 220.48848, 176.148004)">73.48 ± 0.46</text>
+   </g>
+   <g id="text_38">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="358.9272" y="176.148004" transform="rotate(-0, 358.9272, 176.148004)">80.12 ± 0.25</text>
+   </g>
+   <g id="text_39">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="495.4608" y="176.148004" transform="rotate(-0, 495.4608, 176.148004)">86.65 ± 0.20</text>
+   </g>
+   <g id="text_40">
+    <text style="fill: #203040; font: 9.6px 'sans-serif'; text-anchor: end" x="631.9944" y="176.148004" transform="rotate(-0, 631.9944, 176.148004)">ADR-SNN Tab. 1</text>
+   </g>
+   <g id="text_41">
+    <text style="fill: #0e615c; font: 700 9.6px 'sans-serif'; text-anchor: start" x="12.8304" y="198.152945" transform="rotate(-0, 12.8304, 198.152945)">DAG-SNN</text>
+   </g>
+   <g id="text_42">
+    <text style="fill: #0e615c; font: 700 9.6px 'sans-serif'; text-anchor: end" x="220.48848" y="198.152945" transform="rotate(-0, 220.48848, 198.152945)">69.07</text>
+   </g>
+   <g id="text_43">
+    <text style="fill: #0e615c; font: 700 9.6px 'sans-serif'; text-anchor: end" x="358.9272" y="198.152945" transform="rotate(-0, 358.9272, 198.152945)">71.87</text>
+   </g>
+   <g id="text_44">
+    <text style="fill: #0e615c; font: 700 9.6px 'sans-serif'; text-anchor: end" x="495.4608" y="198.152945" transform="rotate(-0, 495.4608, 198.152945)">74.50</text>
+   </g>
+   <g id="text_45">
+    <text style="fill: #0e615c; font: 700 9.6px 'sans-serif'; text-anchor: end" x="631.9944" y="198.152945" transform="rotate(-0, 631.9944, 198.152945)">Local</text>
+   </g>
+   <g id="text_46">
+    <text style="fill: #526577; font: 8.5px 'sans-serif'; text-anchor: start" x="12.8304" y="220.550642" transform="rotate(-0, 12.8304, 220.550642)">Han et al., ADR-SNN (arXiv:2309.09550v4), quoted, not reproduced. Local seeds: 5 steps: [0]; 10 steps: [0]; 20 steps: [0]</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pfbdde5cc83">
+   <rect x="6.48" y="6.48" width="635.04" height="252.9792"/>
+  </clipPath>
+ </defs>
+</svg>

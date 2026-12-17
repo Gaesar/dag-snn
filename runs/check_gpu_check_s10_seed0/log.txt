@@ -1,0 +1,119 @@
+2026-12-14 10:13:24 | Configuration: {"T": 4, "adapt": 0.5, "alpha": 1.0, "amp": false, "batch_size": 16, "data_root": "data", "device": "cuda", "dim": 32, "epochs": 1, "eval_batch_size": 24, "fake_data": false, "graph_seed": 0, "hidden": 24, "initial": 0.5, "lif_backend": "auto", "lr": 0.001, "margin": 0.1, "no_progress": false, "nodes": 6, "out_dir": "runs/check_gpu_check_s10_seed0", "p": 0.65, "prior": 0.3, "probe": 16, "resume": "", "rho": 0.5, "rho_edge": 0.5, "seed": 0, "sim_high": 1.0, "sim_low": 0.0, "smoke": true, "steps": 10, "tag": "gpu_check", "tasks": 0, "test_limit": 24, "train_limit": 48, "wd": 0.0001, "workers": 4}
+2026-12-14 10:13:27 | Torch 2.5.1+cu124 | cuda (NVIDIA GeForce RTX 4090 D), LIF torch, AMP False, output runs/check_gpu_check_s10_seed0
+2026-12-14 10:13:27 | Network 134148 params, router 9385, 6 nodes, 11 gates, 10 classes/task
+2026-12-14 10:13:27 | Task 1/10 | train 48 test 24 | cosine [] | new channels/layer 16..16
+2026-12-14 10:13:29 | Task 1 epoch 1/1 CE 2.3189 margin 0.0000 train 4.17% 19.0 img/s | 2.53s lr 0.000258 peak 0.14 GiB scale 1
+2026-12-14 10:13:30 | After 1 test 1: 8.33% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:30 | Elapsed 3.7s | frozen 36.67% | BWT 0.00 forgetting 0.00 pp
+2026-12-14 10:13:30 | Task 1 final avg 8.33%, new 176 reused 0, alive 4
+2026-12-14 10:13:30 | Saved checkpoint.pt and results.json after task 1
+2026-12-14 10:13:30 | Task 2/10 | train 48 test 24 | cosine [0.9756] | new channels/layer 1..2
+2026-12-14 10:13:31 | Task 2 epoch 1/1 CE 2.3020 margin 0.0386 train 8.33% 141.8 img/s | 0.34s lr 0.000258 peak 0.14 GiB scale 1
+2026-12-14 10:13:31 | After 2 test 1: 8.33% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:31 | After 2 test 2: 8.33% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:31 | Elapsed 0.5s | frozen 38.96% | BWT 0.00 forgetting 0.00 pp
+2026-12-14 10:13:31 | Task 2 final avg 8.33%, new 11 reused 165, alive 4
+2026-12-14 10:13:31 | Saved checkpoint.pt and results.json after task 2
+2026-12-14 10:13:31 | Task 3/10 | train 48 test 24 | cosine [0.9811, 0.9871] | new channels/layer 1..2
+2026-12-14 10:13:31 | Task 3 epoch 1/1 CE 2.3058 margin 0.0375 train 10.42% 132.2 img/s | 0.36s lr 0.000258 peak 0.14 GiB scale 1
+2026-12-14 10:13:31 | After 3 test 1: 8.33% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:31 | After 3 test 2: 8.33% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:31 | After 3 test 3: 8.33% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:31 | Elapsed 0.5s | frozen 42.50% | BWT 0.00 forgetting 0.00 pp
+2026-12-14 10:13:31 | Task 3 final avg 8.33%, new 17 reused 135, alive 5
+2026-12-14 10:13:31 | Saved checkpoint.pt and results.json after task 3
+2026-12-14 10:13:31 | Task 4/10 | train 48 test 24 | cosine [0.9755, 0.9903, 0.9808] | new channels/layer 1..2
+2026-12-14 10:13:32 | Task 4 epoch 1/1 CE 2.2969 margin 0.0317 train 6.25% 139.0 img/s | 0.35s lr 0.000258 peak 0.14 GiB scale 1
+2026-12-14 10:13:32 | After 4 test 1: 8.33% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:32 | After 4 test 2: 8.33% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:32 | After 4 test 3: 8.33% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:32 | After 4 test 4: 12.50% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:32 | Elapsed 0.5s | frozen 44.38% | BWT 0.00 forgetting 0.00 pp
+2026-12-14 10:13:32 | Task 4 final avg 9.38%, new 9 reused 135, alive 3
+2026-12-14 10:13:32 | Saved checkpoint.pt and results.json after task 4
+2026-12-14 10:13:32 | Task 5/10 | train 48 test 24 | cosine [0.9809, 0.9756, 0.9695, 0.9853] | new channels/layer 1..3
+2026-12-14 10:13:32 | Task 5 epoch 1/1 CE 2.2942 margin 0.0269 train 8.33% 134.9 img/s | 0.36s lr 0.000258 peak 0.14 GiB scale 1
+2026-12-14 10:13:32 | After 5 test 1: 8.33% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:32 | After 5 test 2: 8.33% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:32 | After 5 test 3: 8.33% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:32 | After 5 test 4: 16.67% | Jaccard channels 0.9862 edges 1.0000
+2026-12-14 10:13:32 | After 5 test 5: 4.17% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:32 | Elapsed 0.5s | frozen 46.67% | BWT 1.04 forgetting 0.00 pp
+2026-12-14 10:13:32 | Task 5 final avg 9.17%, new 11 reused 165, alive 4
+2026-12-14 10:13:32 | Saved checkpoint.pt and results.json after task 5
+2026-12-14 10:13:32 | Task 6/10 | train 48 test 24 | cosine [0.9837, 0.9878, 0.98, 0.9857, 0.9865] | new channels/layer 1..3
+2026-12-14 10:13:33 | Task 6 epoch 1/1 CE 2.2917 margin 0.0223 train 16.67% 150.6 img/s | 0.32s lr 0.000258 peak 0.14 GiB scale 1
+2026-12-14 10:13:33 | After 6 test 1: 8.33% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:33 | After 6 test 2: 8.33% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:33 | After 6 test 3: 8.33% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:33 | After 6 test 4: 12.50% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:33 | After 6 test 5: 4.17% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:33 | After 6 test 6: 12.50% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:33 | Elapsed 0.5s | frozen 48.96% | BWT 0.00 forgetting 0.83 pp
+2026-12-14 10:13:33 | Task 6 final avg 9.03%, new 11 reused 165, alive 4
+2026-12-14 10:13:33 | Saved checkpoint.pt and results.json after task 6
+2026-12-14 10:13:33 | Task 7/10 | train 48 test 24 | cosine [0.9624, 0.971, 0.9649, 0.9503, 0.96, 0.9679] | new channels/layer 1..4
+2026-12-14 10:13:33 | Task 7 epoch 1/1 CE 2.3106 margin 0.0227 train 6.25% 148.9 img/s | 0.32s lr 0.000258 peak 0.14 GiB scale 1
+2026-12-14 10:13:33 | After 7 test 1: 12.50% | Jaccard channels 0.9887 edges 1.0000
+2026-12-14 10:13:33 | After 7 test 2: 8.33% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:33 | After 7 test 3: 8.33% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:33 | After 7 test 4: 12.50% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:33 | After 7 test 5: 4.17% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:33 | After 7 test 6: 8.33% | Jaccard channels 0.9887 edges 1.0000
+2026-12-14 10:13:33 | After 7 test 7: 4.17% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:33 | Elapsed 0.5s | frozen 52.08% | BWT 0.00 forgetting 1.39 pp
+2026-12-14 10:13:33 | Task 7 final avg 8.33%, new 15 reused 161, alive 4
+2026-12-14 10:13:33 | Saved checkpoint.pt and results.json after task 7
+2026-12-14 10:13:34 | Task 8/10 | train 48 test 24 | cosine [0.9621, 0.9802, 0.9754, 0.9681, 0.9779, 0.9838, 0.9908] | new channels/layer 2..5
+2026-12-14 10:13:34 | Task 8 epoch 1/1 CE 2.3121 margin 0.0197 train 10.42% 144.1 img/s | 0.33s lr 0.000258 peak 0.14 GiB scale 1
+2026-12-14 10:13:34 | After 8 test 1: 16.67% | Jaccard channels 0.9887 edges 1.0000
+2026-12-14 10:13:34 | After 8 test 2: 8.33% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:34 | After 8 test 3: 8.33% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:34 | After 8 test 4: 12.50% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:34 | After 8 test 5: 4.17% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:34 | After 8 test 6: 12.50% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:34 | After 8 test 7: 4.17% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:34 | After 8 test 8: 8.33% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:34 | Elapsed 0.6s | frozen 56.67% | BWT 1.19 forgetting 0.60 pp
+2026-12-14 10:13:34 | Task 8 final avg 9.38%, new 22 reused 154, alive 4
+2026-12-14 10:13:34 | Saved checkpoint.pt and results.json after task 8
+2026-12-14 10:13:34 | Task 9/10 | train 48 test 24 | cosine [0.9804, 0.96, 0.9616, 0.9709, 0.9906, 0.9769, 0.9756, 0.9846] | new channels/layer 2..8
+2026-12-14 10:13:35 | Task 9 epoch 1/1 CE 2.3170 margin 0.0186 train 4.17% 136.0 img/s | 0.35s lr 0.000258 peak 0.14 GiB scale 1
+2026-12-14 10:13:35 | After 9 test 1: 16.67% | Jaccard channels 0.9887 edges 1.0000
+2026-12-14 10:13:35 | After 9 test 2: 8.33% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:35 | After 9 test 3: 8.33% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:35 | After 9 test 4: 12.50% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:35 | After 9 test 5: 4.17% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:35 | After 9 test 6: 12.50% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:35 | After 9 test 7: 4.17% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:35 | After 9 test 8: 8.33% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:35 | After 9 test 9: 4.17% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:35 | Elapsed 0.7s | frozen 61.25% | BWT 1.04 forgetting 0.52 pp
+2026-12-14 10:13:35 | Task 9 final avg 8.80%, new 22 reused 154, alive 4
+2026-12-14 10:13:35 | Saved checkpoint.pt and results.json after task 9
+2026-12-14 10:13:35 | Task 10/10 | train 48 test 24 | cosine [0.9706, 0.9835, 0.9714, 0.9892, 0.9707, 0.9935, 0.9878, 0.9869, 0.9933] | new channels/layer 6..16
+2026-12-14 10:13:35 | Task 10 epoch 1/1 CE 2.2992 margin 0.0174 train 8.33% 146.0 img/s | 0.33s lr 0.000258 peak 0.14 GiB scale 1
+2026-12-14 10:13:35 | After 10 test 1: 8.33% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:35 | After 10 test 2: 8.33% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:35 | After 10 test 3: 8.33% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:35 | After 10 test 4: 16.67% | Jaccard channels 0.8182 edges 0.4286
+2026-12-14 10:13:35 | After 10 test 5: 4.17% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:35 | After 10 test 6: 12.50% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:35 | After 10 test 7: 4.17% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:35 | After 10 test 8: 8.33% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:35 | After 10 test 9: 4.17% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:35 | After 10 test 10: 16.67% | Jaccard channels 1.0000 edges 1.0000
+2026-12-14 10:13:35 | Energy task 1: Eq2 0.01158 event 0.00882 full-event 0.02255 mJ/image, nonbinary 0
+2026-12-14 10:13:36 | Energy task 2: Eq2 0.01148 event 0.00887 full-event 0.02317 mJ/image, nonbinary 0
+2026-12-14 10:13:36 | Energy task 3: Eq2 0.01028 event 0.00878 full-event 0.02355 mJ/image, nonbinary 0
+2026-12-14 10:13:36 | Energy task 4: Eq2 0.01141 event 0.00864 full-event 0.02302 mJ/image, nonbinary 0
+2026-12-14 10:13:36 | Energy task 5: Eq2 0.01112 event 0.00858 full-event 0.02305 mJ/image, nonbinary 0
+2026-12-14 10:13:36 | Energy task 6: Eq2 0.01148 event 0.00882 full-event 0.02363 mJ/image, nonbinary 0
+2026-12-14 10:13:36 | Energy task 7: Eq2 0.01118 event 0.00858 full-event 0.02244 mJ/image, nonbinary 0
+2026-12-14 10:13:36 | Energy task 8: Eq2 0.01128 event 0.00883 full-event 0.02326 mJ/image, nonbinary 0
+2026-12-14 10:13:36 | Energy task 9: Eq2 0.01148 event 0.00875 full-event 0.02305 mJ/image, nonbinary 0
+2026-12-14 10:13:36 | Energy task 10: Eq2 0.01311 event 0.00879 full-event 0.02347 mJ/image, nonbinary 0
+2026-12-14 10:13:36 | Elapsed 0.9s | frozen 85.83% | BWT 0.46 forgetting 0.93 pp
+2026-12-14 10:13:36 | Task 10 final avg 9.17%, new 118 reused 90, alive 5
+2026-12-14 10:13:36 | Saved checkpoint.pt and results.json after task 10
+2026-12-14 10:13:36 | Finished in 9.1s this session | AAC 9.17%

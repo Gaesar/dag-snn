@@ -1,0 +1,11 @@
+# Tested with Python 3.10 (CPU: torch 2.5.1+cpu).  For a GPU server install the CUDA build of
+# the same version first, e.g.
+#     pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1
+torchvision==0.20.1
+spikingjelly==0.0.0.0.14
+numpy>=1.24,<2
+matplotlib>=3.7
+scipy>=1.10
+networkx>=3.1
+tqdm>=4.65
